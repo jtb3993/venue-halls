@@ -1,0 +1,62 @@
+{
+  "id": "vh-040",
+  "name": "Bakewell Town Hall",
+  "slug": "bakewell-town-hall",
+  "charityNumber": "313012",
+  "address": {
+    "street": "Bridge Street",
+    "town": "Bakewell",
+    "county": "Derbyshire",
+    "countySlug": "derbyshire",
+    "postcode": "DE45 1DS",
+    "region": "East Midlands",
+    "regionSlug": "east-midlands"
+  },
+  "coordinates": {
+    "lat": 53.2132,
+    "lng": -1.6758
+  },
+  "categories": [
+    "town-hall"
+  ],
+  "suitableFor": [
+    "weddings",
+    "parties",
+    "meetings",
+    "concerts",
+    "exhibitions",
+    "corporate"
+  ],
+  "description": "Bakewell Town Hall occupies a commanding position on Bridge Street in the only town within the Peak District National Park. Built of local gritstone in 1709, this Grade II listed building combines Georgian grandeur with the rugged character of the Derbyshire Dales.\n\nThe first-floor assembly room seats 80 beneath an ornate plaster ceiling and tall sash windows overlooking the medieval bridge over the River Wye. The room has hosted civic functions for over 300 years and remains one of the Peak District's most distinguished event spaces. A ground-floor market hall provides additional flexible space.\n\nBakewell is synonymous with its famous pudding, and the town's Monday market has traded since 1254. Chatsworth House, seat of the Duke of Devonshire and one of England's greatest country houses, is 3 miles east. Haddon Hall, a remarkably preserved medieval manor, is 2 miles south.\n\nThe town is well-connected by road: the A6 and A619 provide access from Sheffield (13 miles), Matlock (8 miles), and Buxton (12 miles). Chesterfield station, 14 miles east, offers trains to London St Pancras via the Midland Main Line.",
+  "shortDescription": "Grade II listed Georgian town hall in Bakewell, Peak District, seating 80 with ornate assembly room.",
+  "capacity": {
+    "seated": 80,
+    "standing": 110
+  },
+  "facilities": [
+    "kitchen",
+    "heating",
+    "toilets",
+    "wifi"
+  ],
+  "hireRates": {
+    "hourly": "£20-£28",
+    "halfDay": "£80-£110",
+    "fullDay": "£160-£220",
+    "notes": "Licensed for civil ceremonies. Premium rates for weekend weddings."
+  },
+  "contact": {
+    "email": "hire@bakewelltownhall.co.uk"
+  },
+  "nearbyLandmarks": [
+    "Chatsworth House (3 miles)",
+    "Haddon Hall (2 miles)",
+    "Peak District National Park (in)"
+  ],
+  "transportLinks": "Chesterfield station 14 miles. Sheffield 13 miles.",
+  "parkingInfo": "Public car parks in town centre, 3-minute walk.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

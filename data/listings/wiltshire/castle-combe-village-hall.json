@@ -1,0 +1,60 @@
+{
+  "id": "vh-043",
+  "name": "Castle Combe Village Hall",
+  "slug": "castle-combe-village-hall",
+  "charityNumber": "314012",
+  "address": {
+    "street": "Upper Castle Combe",
+    "town": "Castle Combe",
+    "county": "Wiltshire",
+    "countySlug": "wiltshire",
+    "postcode": "SN14 7HU",
+    "region": "South West",
+    "regionSlug": "south-west"
+  },
+  "coordinates": {
+    "lat": 51.4885,
+    "lng": -2.2287
+  },
+  "categories": [
+    "village-hall"
+  ],
+  "suitableFor": [
+    "weddings",
+    "parties",
+    "meetings",
+    "classes"
+  ],
+  "description": "Castle Combe Village Hall serves a village that has earned the title 'prettiest village in England' — a bold claim backed by its honey-coloured Cotswold stone cottages, medieval market cross, and the By Brook flowing beneath a packhorse bridge. The village has featured in Stardust, War Horse, and Downton Abbey.\n\nThe hall in Upper Castle Combe seats 65 above the main village, with views across the Bybrook valley. The space is well-maintained with a kitchen and modern heating. Wedding receptions here benefit from the extraordinary village setting — photographs on the main street and bridge are unforgettable.\n\nDespite its remote feel, Castle Combe is only 5 miles from the M4 (junction 17) and 12 miles from Bath. Chippenham station, 5 miles east, provides direct trains to London Paddington in 70 minutes and to Bristol in 15 minutes. The Castle Combe racing circuit is 1 mile north.\n\nParking is limited in the village itself — visitors use the car park at the top of the hill, where the hall is conveniently located.",
+  "shortDescription": "Village hall in Castle Combe, 'prettiest village in England', seating 65 with Cotswold valley views.",
+  "capacity": {
+    "seated": 65,
+    "standing": 95
+  },
+  "facilities": [
+    "kitchen",
+    "parking",
+    "heating",
+    "toilets",
+    "wheelchair-access"
+  ],
+  "hireRates": {
+    "hourly": "£14-£20",
+    "halfDay": "£55-£75",
+    "fullDay": "£110-£150"
+  },
+  "contact": {
+    "email": "bookings@castlecombevh.org.uk"
+  },
+  "nearbyLandmarks": [
+    "Castle Combe village (0.2 miles)",
+    "M4 junction 17 (5 miles)",
+    "Bath (12 miles)"
+  ],
+  "transportLinks": "Chippenham station 5 miles (trains to London Paddington).",
+  "parkingInfo": "Car park at top of village, adjacent to hall.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

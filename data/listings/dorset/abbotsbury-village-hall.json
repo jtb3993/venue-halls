@@ -1,0 +1,58 @@
+{
+  "id": "vh-047",
+  "name": "Abbotsbury Village Hall",
+  "slug": "abbotsbury-village-hall",
+  "charityNumber": "315234",
+  "address": {
+    "street": "Back Street",
+    "town": "Abbotsbury",
+    "county": "Dorset",
+    "countySlug": "dorset",
+    "postcode": "DT3 4JR",
+    "region": "South West",
+    "regionSlug": "south-west"
+  },
+  "coordinates": {
+    "lat": 50.6631,
+    "lng": -2.6025
+  },
+  "categories": [
+    "village-hall"
+  ],
+  "suitableFor": [
+    "parties",
+    "meetings",
+    "classes",
+    "workshops"
+  ],
+  "description": "Abbotsbury Village Hall sits in a village of golden stone cottages sheltered behind Chesil Beach on Dorset's Jurassic Coast. The village is famous for its Swannery — the only managed colony of mute swans in the world, operating since the 14th century — and its subtropical gardens.\n\nThe hall seats 55 in a pleasant room on Back Street, with a kitchen and basic facilities. It serves a small but active community and is available for private hire. The hall's modest scale suits intimate celebrations and gatherings that take advantage of the village's remarkable setting.\n\nThe South West Coast Path passes through Abbotsbury, with dramatic clifftop walks east to Portland and west toward Bridport. Chesil Beach, an 18-mile shingle barrier, stretches away to the southeast. St Catherine's Chapel on the hill above the village provides panoramic views.\n\nDorchester is 9 miles east, and Weymouth is 10 miles southeast. Dorchester South station provides services to London Waterloo. Parking is available in the village car park.",
+  "shortDescription": "Stone village hall in Abbotsbury on the Jurassic Coast, seating 55 near the famous Swannery.",
+  "capacity": {
+    "seated": 55,
+    "standing": 75
+  },
+  "facilities": [
+    "kitchen",
+    "heating",
+    "toilets"
+  ],
+  "hireRates": {
+    "hourly": "£8-£12",
+    "halfDay": "£30-£42",
+    "fullDay": "£60-£85"
+  },
+  "contact": {
+    "email": "hire@abbotsburyvh.org.uk"
+  },
+  "nearbyLandmarks": [
+    "Abbotsbury Swannery (0.5 miles)",
+    "Chesil Beach (0.3 miles)",
+    "Subtropical Gardens (0.3 miles)"
+  ],
+  "transportLinks": "Dorchester South station 9 miles. Weymouth 10 miles.",
+  "parkingInfo": "Village car park, 2-minute walk.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

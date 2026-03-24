@@ -1,0 +1,61 @@
+{
+  "id": "vh-026",
+  "name": "Robin Hood's Bay Village Hall",
+  "slug": "robin-hoods-bay-village-hall",
+  "charityNumber": "308678",
+  "address": {
+    "street": "Station Road",
+    "town": "Robin Hood's Bay",
+    "county": "North Yorkshire",
+    "countySlug": "north-yorkshire",
+    "postcode": "YO22 4RL",
+    "region": "Yorkshire and the Humber",
+    "regionSlug": "yorkshire-and-the-humber"
+  },
+  "coordinates": {
+    "lat": 54.432,
+    "lng": -0.5335
+  },
+  "categories": [
+    "village-hall"
+  ],
+  "suitableFor": [
+    "parties",
+    "meetings",
+    "classes",
+    "exhibitions",
+    "fundraisers"
+  ],
+  "description": "Robin Hood's Bay Village Hall serves one of the most dramatic coastal villages in England. The village tumbles down steep cliffs to a rocky beach, with narrow alleyways threading between red-roofed cottages that once sheltered smugglers. The hall sits on Station Road at the top of the village, a more practical location than the precipitous old village below.\n\nThe main hall seats 60 and hosts a lively programme of community events, from art exhibitions to folk music nights. The hall is particularly busy during the village's annual festivals and is available for private hire. A functional kitchen and modern heating make it comfortable year-round.\n\nRobin Hood's Bay marks the end (or start) of Wainwright's famous Coast to Coast Walk from St Bees in Cumbria, and the hall is a popular celebration venue for walkers completing the 192-mile journey. The Cleveland Way also passes through the village.\n\nWhitby, with its abbey ruins, harbour, and railway station, is 5 miles north along a spectacular clifftop road. Scarborough is 15 miles south. The village car park at the top of the hill is the only option — no vehicles can access the lower village.",
+  "shortDescription": "Clifftop village hall in Robin Hood's Bay, seating 60, popular with Coast to Coast walkers.",
+  "capacity": {
+    "seated": 60,
+    "standing": 85
+  },
+  "facilities": [
+    "kitchen",
+    "parking",
+    "heating",
+    "toilets",
+    "wheelchair-access"
+  ],
+  "hireRates": {
+    "hourly": "£10-£14",
+    "halfDay": "£38-£50",
+    "fullDay": "£75-£100"
+  },
+  "contact": {
+    "email": "bookings@rhbvillagehall.org.uk"
+  },
+  "nearbyLandmarks": [
+    "Cleveland Way (through village)",
+    "Whitby Abbey (5 miles)",
+    "Ravenscar (3 miles)"
+  ],
+  "transportLinks": "Whitby station 5 miles. Scarborough 15 miles.",
+  "parkingInfo": "Village car park at top of hill, adjacent to hall.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

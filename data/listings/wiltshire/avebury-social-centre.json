@@ -1,0 +1,61 @@
+{
+  "id": "vh-044",
+  "name": "Avebury Social Centre",
+  "slug": "avebury-social-centre",
+  "charityNumber": "314234",
+  "address": {
+    "street": "High Street",
+    "town": "Avebury",
+    "county": "Wiltshire",
+    "countySlug": "wiltshire",
+    "postcode": "SN8 1RF",
+    "region": "South West",
+    "regionSlug": "south-west"
+  },
+  "coordinates": {
+    "lat": 51.428,
+    "lng": -1.8548
+  },
+  "categories": [
+    "social-club"
+  ],
+  "suitableFor": [
+    "meetings",
+    "classes",
+    "workshops",
+    "parties",
+    "fundraisers"
+  ],
+  "description": "Avebury Social Centre sits within one of the most extraordinary archaeological landscapes in the world. The village is uniquely built inside a vast Neolithic stone circle — a UNESCO World Heritage Site predating Stonehenge — and the social centre on the High Street provides a community space amid this prehistoric marvel.\n\nThe centre seats 55 in a functional main room with a small stage area. A kitchen and bar facilities are available for events. The centre is popular for history and archaeology talks, and its location makes it a natural gathering point for visitors exploring the wider landscape.\n\nThe Avebury stone circle, West Kennet Long Barrow, Silbury Hill, and The Sanctuary are all within walking distance, forming one of Europe's most important prehistoric complexes. The Alexander Keiller Museum (National Trust) in the village provides context. The Red Lion, one of England's only pubs inside a stone circle, sits across the road.\n\nSwindon is 10 miles north, and Pewsey station (on the Great Western Main Line) is 8 miles south. The car park at the village entrance provides 100+ spaces.",
+  "shortDescription": "Community venue inside Avebury's UNESCO stone circle, seating 55 with bar and stage.",
+  "capacity": {
+    "seated": 55,
+    "standing": 80
+  },
+  "facilities": [
+    "kitchen",
+    "heating",
+    "toilets",
+    "bar",
+    "stage"
+  ],
+  "hireRates": {
+    "hourly": "£10-£14",
+    "halfDay": "£38-£50",
+    "fullDay": "£75-£100"
+  },
+  "contact": {
+    "email": "info@aveburysocialcentre.org.uk"
+  },
+  "nearbyLandmarks": [
+    "Avebury Stone Circle (adjacent)",
+    "Silbury Hill (1 mile)",
+    "West Kennet Long Barrow (1.5 miles)"
+  ],
+  "transportLinks": "Swindon 10 miles. Pewsey station 8 miles.",
+  "parkingInfo": "National Trust car park with 100+ spaces at village entrance.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

@@ -1,0 +1,59 @@
+{
+  "id": "vh-038",
+  "name": "Abinger Hammer Village Hall",
+  "slug": "abinger-hammer-village-hall",
+  "charityNumber": "312234",
+  "address": {
+    "street": "Abinger Lane",
+    "town": "Abinger Hammer",
+    "county": "Surrey",
+    "countySlug": "surrey",
+    "postcode": "RH5 6QZ",
+    "region": "South East",
+    "regionSlug": "south-east"
+  },
+  "coordinates": {
+    "lat": 51.214,
+    "lng": -0.469
+  },
+  "categories": [
+    "village-hall"
+  ],
+  "suitableFor": [
+    "meetings",
+    "classes",
+    "fitness",
+    "workshops",
+    "children-parties"
+  ],
+  "description": "Abinger Hammer Village Hall serves a quiet Surrey Hills village best known for its iconic clock that overhangs the A25, depicting a blacksmith striking an anvil on the hour. The hall on Abinger Lane provides a peaceful retreat for community activities in one of the most wooded and scenic parts of Surrey.\n\nThe compact hall seats 45, making it suited to smaller gatherings, classes, and meetings. A basic kitchen provides tea and coffee facilities, and the hall has modern heating. The surrounding countryside, including Friday Street (a hamlet around a millpond often claimed as Surrey's most photographed spot), draws walkers year-round.\n\nLeith Hill, at 294 metres the highest point in southeast England, is 3 miles south and topped by an 18th-century tower offering views to the English Channel. The Greensand Way long-distance path passes through the village.\n\nDorking station is 4 miles east with services to London Victoria and Waterloo. The A25 provides road access, though parking in the village is limited to roadside spaces.",
+  "shortDescription": "Compact village hall in scenic Abinger Hammer in the Surrey Hills, seating 45.",
+  "capacity": {
+    "seated": 45,
+    "standing": 65
+  },
+  "facilities": [
+    "kitchen",
+    "heating",
+    "toilets"
+  ],
+  "hireRates": {
+    "hourly": "£8-£12",
+    "halfDay": "£30-£42",
+    "fullDay": "£60-£85"
+  },
+  "contact": {
+    "email": "hire@abingervillagehall.org.uk"
+  },
+  "nearbyLandmarks": [
+    "Leith Hill (3 miles)",
+    "Friday Street (1 mile)",
+    "Surrey Hills AONB (in)"
+  ],
+  "transportLinks": "Dorking station 4 miles. A25 access.",
+  "parkingInfo": "Roadside parking only. Limited spaces.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

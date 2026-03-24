@@ -1,0 +1,62 @@
+{
+  "id": "vh-031",
+  "name": "Aldeburgh Jubilee Hall",
+  "slug": "aldeburgh-jubilee-hall",
+  "charityNumber": "310012",
+  "address": {
+    "street": "Crabbe Street",
+    "town": "Aldeburgh",
+    "county": "Suffolk",
+    "countySlug": "suffolk",
+    "postcode": "IP15 5BN",
+    "region": "East of England",
+    "regionSlug": "east-of-england"
+  },
+  "coordinates": {
+    "lat": 52.152,
+    "lng": 1.6012
+  },
+  "categories": [
+    "village-hall"
+  ],
+  "suitableFor": [
+    "concerts",
+    "exhibitions",
+    "meetings",
+    "classes",
+    "workshops"
+  ],
+  "description": "Aldeburgh Jubilee Hall is inseparable from the town's extraordinary musical heritage. Benjamin Britten and Peter Pears performed here, and the hall remains a key venue in the Aldeburgh Festival — one of the world's great classical music festivals, now centred at nearby Snape Maltings.\n\nThe hall seats 85 in its main space, with good natural acoustics that suit chamber music, recitals, and spoken word events. A smaller meeting room and kitchen complete the facilities. The hall sits on Crabbe Street, named after the poet George Crabbe whose work inspired Britten's opera Peter Grimes.\n\nAldeburgh's shingle beach is a stone's throw from the hall, and the town retains the character of a working fishing village alongside its arts credentials. Fresh fish is sold daily from the beach huts. The Maggi Hambling scallop sculpture sits on the shore to the north, and Thorpeness with its eccentric House in the Clouds is 2 miles along the coast.\n\nIpswich station is 25 miles south, with services to London Liverpool Street. Parking is available on Crabbe Street and in the town car parks.",
+  "shortDescription": "Iconic arts venue in Aldeburgh, seating 85 — a key Aldeburgh Festival hall with fine acoustics.",
+  "capacity": {
+    "seated": 85,
+    "standing": 110
+  },
+  "facilities": [
+    "kitchen",
+    "heating",
+    "toilets",
+    "stage",
+    "wheelchair-access"
+  ],
+  "hireRates": {
+    "hourly": "£16-£22",
+    "halfDay": "£60-£80",
+    "fullDay": "£120-£160",
+    "notes": "Festival period hire rates may differ."
+  },
+  "contact": {
+    "email": "hall@aldeburghjubileehall.co.uk"
+  },
+  "nearbyLandmarks": [
+    "Snape Maltings (5 miles)",
+    "Aldeburgh Beach (0.1 miles)",
+    "RSPB Minsmere (6 miles)"
+  ],
+  "transportLinks": "Ipswich station 25 miles. Limited bus service.",
+  "parkingInfo": "Street parking and town car parks.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

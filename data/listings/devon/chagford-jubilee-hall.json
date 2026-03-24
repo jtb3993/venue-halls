@@ -1,0 +1,61 @@
+{
+  "id": "vh-002",
+  "name": "Chagford Jubilee Hall",
+  "slug": "chagford-jubilee-hall",
+  "charityNumber": "301892",
+  "address": {
+    "street": "Lower Street",
+    "town": "Chagford",
+    "county": "Devon",
+    "countySlug": "devon",
+    "postcode": "TQ13 8AE",
+    "region": "South West",
+    "regionSlug": "south-west"
+  },
+  "coordinates": {
+    "lat": 50.672,
+    "lng": -3.8375
+  },
+  "categories": [
+    "village-hall"
+  ],
+  "suitableFor": [
+    "weddings",
+    "parties",
+    "meetings",
+    "classes",
+    "concerts",
+    "exhibitions"
+  ],
+  "description": "Nestled on the edge of Dartmoor National Park, Chagford Jubilee Hall is a charming stone-built venue in one of Devon's most beloved market towns. The hall sits on Lower Street, a short stroll from Chagford's historic square with its independent shops, cafes, and the famous Gidleigh Park nearby.\n\nThe Jubilee Hall offers a light-filled main space that seats 80 comfortably or holds 120 for standing events. Its position on the doorstep of Dartmoor makes it an inspired choice for wedding receptions where guests can enjoy the dramatic moorland scenery. The Teign Valley and Castle Drogo (National Trust) are both within easy reach for stunning photography locations.\n\nInside, you'll find a fully fitted kitchen, a small stage suitable for acoustic performances, and modern heating throughout — essential given the hall's elevated position. The timber-framed ceiling and large windows create a warm, inviting atmosphere that suits everything from art exhibitions to harvest suppers.\n\nChagford is approximately 15 miles west of Exeter via the A382. Parking is available in the town's public car park, a two-minute walk from the hall. The town's swimming pool and recreation ground are adjacent, making the hall popular for children's party hire during summer months.",
+  "shortDescription": "Stone-built hall on the edge of Dartmoor in charming Chagford, seating 80 with kitchen and stage.",
+  "capacity": {
+    "seated": 80,
+    "standing": 120
+  },
+  "facilities": [
+    "kitchen",
+    "heating",
+    "toilets",
+    "stage"
+  ],
+  "hireRates": {
+    "hourly": "£12-£16",
+    "halfDay": "£45-£65",
+    "fullDay": "£90-£130"
+  },
+  "contact": {
+    "email": "hire@chagford-jubilee-hall.org.uk"
+  },
+  "nearbyLandmarks": [
+    "Dartmoor National Park (adjacent)",
+    "Castle Drogo (5 miles)",
+    "Gidleigh Park (2 miles)"
+  ],
+  "transportLinks": "15 miles from Exeter via A382. Limited bus service from Exeter.",
+  "parkingInfo": "Public car park in town centre, 2-minute walk.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

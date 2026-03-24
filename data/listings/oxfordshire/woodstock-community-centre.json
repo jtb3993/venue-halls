@@ -1,0 +1,63 @@
+{
+  "id": "vh-013",
+  "name": "Woodstock Community Centre",
+  "slug": "woodstock-community-centre",
+  "charityNumber": "305678",
+  "address": {
+    "street": "New Road",
+    "town": "Woodstock",
+    "county": "Oxfordshire",
+    "countySlug": "oxfordshire",
+    "postcode": "OX20 1PB",
+    "region": "South East",
+    "regionSlug": "south-east"
+  },
+  "coordinates": {
+    "lat": 51.8487,
+    "lng": -1.3542
+  },
+  "categories": [
+    "community-centre"
+  ],
+  "suitableFor": [
+    "meetings",
+    "classes",
+    "fitness",
+    "workshops",
+    "children-parties"
+  ],
+  "description": "Woodstock Community Centre provides a practical, modern venue in the gateway town to Blenheim Palace, birthplace of Winston Churchill and one of England's grandest stately homes. The centre on New Road is a five-minute walk from Woodstock's attractive high street with its coaching inns and independent shops.\n\nThe main hall seats 60 and is supplemented by two smaller meeting rooms, making the centre flexible for simultaneous bookings. The building benefits from good natural light, modern heating, and accessible facilities throughout. A well-fitted kitchen serves the main hall.\n\nWoodstock draws visitors year-round: Blenheim Palace's parkland (designed by Capability Brown) is free to walk through, the palace hosts events from food festivals to Christmas markets, and the town itself has excellent restaurants. The community centre is popular for regular classes and clubs as well as private hire.\n\nOxford is just 8 miles south on the A44, with frequent bus services taking 25 minutes. Free parking is available in the town's Hensington Road car park, a three-minute walk away.",
+  "shortDescription": "Modern community centre in Woodstock, adjacent to Blenheim Palace, with main hall seating 60 and two meeting rooms.",
+  "capacity": {
+    "seated": 60,
+    "standing": 85
+  },
+  "facilities": [
+    "kitchen",
+    "wheelchair-access",
+    "heating",
+    "toilets",
+    "disabled-toilets",
+    "wifi",
+    "projector"
+  ],
+  "hireRates": {
+    "hourly": "£14-£18",
+    "halfDay": "£50-£70",
+    "fullDay": "£100-£140",
+    "notes": "Meeting rooms from £8/hour."
+  },
+  "contact": {
+    "email": "admin@woodstockcc.org.uk"
+  },
+  "nearbyLandmarks": [
+    "Blenheim Palace (0.5 miles)",
+    "Oxford (8 miles)"
+  ],
+  "transportLinks": "Frequent bus to Oxford (25 min). A44 to Oxford.",
+  "parkingInfo": "Free public car park on Hensington Road, 3-minute walk.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

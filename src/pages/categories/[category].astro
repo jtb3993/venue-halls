@@ -1,0 +1,46 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import BreadcrumbNav from "../../components/BreadcrumbNav.astro";
+import VenueCard from "../../components/VenueCard.astro";
+import { getVenuesByCategory } from "../../utils/venues";
+import { categoryTitle, categoryDescription, canonicalUrl } from "../../utils/seo";
+import { CATEGORY_LABELS } from "../../utils/types";
+import categoriesData from "../../../data/categories.json";
+
+export async function getStaticPaths() {
+  return categoriesData.map((cat: any) => ({
+    params: { category: cat.slug },
+    props: { category: cat },
+  }));
+}
+
+const { category } = Astro.props;
+const venues = getVenuesByCategory(category.slug);
+const canonical = canonicalUrl(`/categories/${category.slug}/`);
+---
+
+<BaseLayout
+  title={categoryTitle(category.slug)}
+  description={categoryDescription(category.slug, venues.length)}
+  canonical={canonical}
+>
+  <div class="max-w-6xl mx-auto px-4 py-8">
+    <BreadcrumbNav crumbs={[
+      { label: "Categories", href: "/categories/" },
+      { label: category.name },
+    ]} />
+
+    <h1 class="text-3xl font-bold text-gray-900 mb-2">{category.name} for Hire</h1>
+    <p class="text-gray-600 mb-8 max-w-2xl">{category.description}</p>
+
+    {venues.length > 0 ? (
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        {venues.map((venue) => (
+          <VenueCard venue={venue} />
+        ))}
+      </div>
+    ) : (
+      <p class="text-gray-500">No venues in this category yet. Check back soon.</p>
+    )}
+  </div>
+</BaseLayout>

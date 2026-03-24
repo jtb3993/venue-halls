@@ -1,0 +1,59 @@
+{
+  "id": "vh-005",
+  "name": "Shaldon Jubilee Hall",
+  "slug": "shaldon-jubilee-hall",
+  "charityNumber": "303112",
+  "address": {
+    "street": "Ringmore Road",
+    "town": "Shaldon",
+    "county": "Devon",
+    "countySlug": "devon",
+    "postcode": "TQ14 0AX",
+    "region": "South West",
+    "regionSlug": "south-west"
+  },
+  "coordinates": {
+    "lat": 50.531,
+    "lng": -3.5123
+  },
+  "categories": [
+    "memorial-hall"
+  ],
+  "suitableFor": [
+    "parties",
+    "meetings",
+    "classes",
+    "fitness",
+    "concerts"
+  ],
+  "description": "Shaldon Jubilee Hall is a well-loved community venue in this pretty seaside village overlooking the Teign estuary. Built to mark Queen Victoria's Diamond Jubilee in 1897, the hall retains its Victorian character with high ceilings and decorative brickwork, while modern upgrades ensure it meets today's standards.\n\nThe main hall seats 70 and is popular for everything from yoga classes and table tennis to birthday celebrations and live music nights. The hall's acoustics are particularly praised by musicians, making it a regular stop on the local folk circuit. A separate committee room seats 15 for smaller gatherings.\n\nShaldon is connected to Teignmouth by a pedestrian ferry across the estuary and by the road bridge. The village's botanical gardens, hidden beach at Ness Cove, and waterfront pubs make it a delightful destination. Teignmouth's mainline railway station is a mile away, providing direct services to Exeter and London Paddington.\n\nThe hall sits on Ringmore Road with street parking available nearby. A small kitchen provides basic catering facilities, and the building is heated throughout the winter months.",
+  "shortDescription": "Victorian memorial hall in seaside Shaldon, seating 70 with fine acoustics and estuary views.",
+  "capacity": {
+    "seated": 70,
+    "standing": 100
+  },
+  "facilities": [
+    "kitchen",
+    "heating",
+    "toilets"
+  ],
+  "hireRates": {
+    "hourly": "£10-£14",
+    "halfDay": "£40-£55",
+    "fullDay": "£80-£110"
+  },
+  "contact": {
+    "email": "hire@shaldon-jubilee-hall.org.uk"
+  },
+  "nearbyLandmarks": [
+    "Teign estuary (adjacent)",
+    "Shaldon Botanical Gardens (0.3 miles)",
+    "Teignmouth (1 mile)"
+  ],
+  "transportLinks": "Teignmouth railway station 1 mile. Pedestrian ferry to Teignmouth.",
+  "parkingInfo": "Street parking on Ringmore Road.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

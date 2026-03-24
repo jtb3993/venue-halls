@@ -1,0 +1,63 @@
+{
+  "id": "vh-048",
+  "name": "Cerne Abbas Village Hall",
+  "slug": "cerne-abbas-village-hall",
+  "charityNumber": "315456",
+  "address": {
+    "street": "Long Street",
+    "town": "Cerne Abbas",
+    "county": "Dorset",
+    "countySlug": "dorset",
+    "postcode": "DT2 7JF",
+    "region": "South West",
+    "regionSlug": "south-west"
+  },
+  "coordinates": {
+    "lat": 50.8117,
+    "lng": -2.4757
+  },
+  "categories": [
+    "village-hall"
+  ],
+  "suitableFor": [
+    "parties",
+    "meetings",
+    "classes",
+    "fitness",
+    "fundraisers"
+  ],
+  "description": "Cerne Abbas Village Hall is in the village overlooked by the Cerne Giant — the famous 180-foot chalk figure carved into the hillside, now believed to date from the Saxon period. The village itself is one of Dorset's most attractive, with timber-framed and stone cottages along Long Street and the ruins of a medieval abbey.\n\nThe hall seats 70 and has been well maintained with a modern kitchen, heating, and accessible facilities. A small garden to the rear provides outdoor space. The hall is regularly used for fitness classes, community groups, and private celebrations.\n\nCerne Abbas sits in the Dorset Downs, surrounded by excellent walking country. The village's Royal Oak and New Inn pubs are well-regarded. The abbey ruins and 14th-century abbey gatehouse add architectural interest, and the village cemetery holds some remarkable memorial stones.\n\nDorchester is 8 miles south, and Sherborne (with its castle and abbey) is 10 miles north. Dorchester South station offers services to London Waterloo. The A352 passes through the village.",
+  "shortDescription": "Village hall in Cerne Abbas beneath the famous Cerne Giant, seating 70 with garden in the Dorset Downs.",
+  "capacity": {
+    "seated": 70,
+    "standing": 100
+  },
+  "facilities": [
+    "kitchen",
+    "parking",
+    "wheelchair-access",
+    "heating",
+    "toilets",
+    "disabled-toilets",
+    "garden"
+  ],
+  "hireRates": {
+    "hourly": "£10-£14",
+    "halfDay": "£38-£50",
+    "fullDay": "£75-£100"
+  },
+  "contact": {
+    "email": "bookings@cerneabbasvh.org.uk"
+  },
+  "nearbyLandmarks": [
+    "Cerne Giant (0.3 miles)",
+    "Cerne Abbey ruins (0.2 miles)",
+    "Dorchester (8 miles)"
+  ],
+  "transportLinks": "Dorchester South station 8 miles. A352 through village.",
+  "parkingInfo": "Village car park on Long Street with 15 spaces.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

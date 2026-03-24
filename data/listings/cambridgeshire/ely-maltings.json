@@ -1,0 +1,69 @@
+{
+  "id": "vh-054",
+  "name": "Ely Maltings",
+  "slug": "ely-maltings",
+  "charityNumber": "317456",
+  "address": {
+    "street": "Ship Lane",
+    "town": "Ely",
+    "county": "Cambridgeshire",
+    "countySlug": "cambridgeshire",
+    "postcode": "CB7 4BB",
+    "region": "East of England",
+    "regionSlug": "east-of-england"
+  },
+  "coordinates": {
+    "lat": 52.3967,
+    "lng": 0.2656
+  },
+  "categories": [
+    "community-centre"
+  ],
+  "suitableFor": [
+    "weddings",
+    "concerts",
+    "exhibitions",
+    "meetings",
+    "corporate",
+    "workshops"
+  ],
+  "description": "The Maltings in Ely is a converted riverside warehouse that serves as one of Cambridgeshire's most characterful event venues. The building sits on Ship Lane beside the Great Ouse, in the shadow of Ely Cathedral — the 'Ship of the Fens', whose octagonal tower dominates the flat landscape for miles around.\n\nThe main hall seats 90 beneath exposed timber beams and retains the industrial character of its malting heritage. A smaller conference room accommodates 25. The building includes a café-bar, professional kitchen, and excellent AV facilities. The riverside terrace provides stunning views of the cathedral and waterfront.\n\nEly's compact city centre offers excellent restaurants, antique shops, and the remarkable Stained Glass Museum within the cathedral. Oliver Cromwell's House is a short walk from the Maltings. The Fens surrounding the city provide unique flat-landscape walking and cycling.\n\nEly station provides direct trains to Cambridge (15 minutes), London King's Cross (70 minutes), and Norwich (55 minutes). The venue is a 5-minute walk from the station. Limited parking on Ship Lane; public car parks in the city centre.",
+  "shortDescription": "Converted riverside maltings in cathedral city Ely, seating 90 with exposed beams and terrace.",
+  "capacity": {
+    "seated": 90,
+    "standing": 130
+  },
+  "facilities": [
+    "commercial-kitchen",
+    "wheelchair-access",
+    "heating",
+    "toilets",
+    "disabled-toilets",
+    "bar",
+    "projector",
+    "sound-system",
+    "wifi",
+    "garden"
+  ],
+  "hireRates": {
+    "hourly": "£20-£28",
+    "halfDay": "£80-£110",
+    "fullDay": "£160-£220",
+    "notes": "River terrace available for drinks receptions. Conference packages on request."
+  },
+  "contact": {
+    "email": "events@elymaltings.co.uk",
+    "website": "https://www.elymaltings.co.uk"
+  },
+  "nearbyLandmarks": [
+    "Ely Cathedral (0.3 miles)",
+    "Oliver Cromwell's House (0.2 miles)",
+    "River Great Ouse (adjacent)"
+  ],
+  "transportLinks": "Ely station 5-minute walk. Cambridge 15 min by train.",
+  "parkingInfo": "Limited Ship Lane parking. City centre car parks 5-minute walk.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

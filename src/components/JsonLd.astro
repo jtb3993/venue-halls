@@ -1,0 +1,42 @@
+---
+import type { Venue } from "../utils/types";
+import { FACILITY_LABELS } from "../utils/types";
+import { canonicalUrl } from "../utils/seo";
+
+interface Props {
+  venue: Venue;
+}
+
+const { venue } = Astro.props;
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "CommunityCenter",
+  name: venue.name,
+  description: venue.shortDescription,
+  address: {
+    "@type": "PostalAddress",
+    ...(venue.address.street && { streetAddress: venue.address.street }),
+    addressLocality: venue.address.town,
+    addressRegion: venue.address.county,
+    postalCode: venue.address.postcode,
+    addressCountry: "GB",
+  },
+  geo: {
+    "@type": "GeoCoordinates",
+    latitude: venue.coordinates.lat,
+    longitude: venue.coordinates.lng,
+  },
+  ...(venue.contact?.phone && { telephone: venue.contact.phone }),
+  ...(venue.contact?.website && { url: venue.contact.website }),
+  ...(venue.capacity?.seated && { maximumAttendeeCapacity: venue.capacity.seated }),
+  amenityFeature: venue.facilities.map((f) => ({
+    "@type": "LocationFeatureSpecification",
+    name: FACILITY_LABELS[f] || f,
+    value: true,
+  })),
+  url: canonicalUrl(`/venues/${venue.address.regionSlug}/${venue.address.countySlug}/${venue.slug}/`),
+};
+---
+
+<script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />

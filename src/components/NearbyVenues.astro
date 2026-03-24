@@ -1,0 +1,32 @@
+---
+import type { Venue } from "../utils/types";
+import { CATEGORY_LABELS } from "../utils/types";
+
+interface Props {
+  venues: Venue[];
+}
+
+const { venues } = Astro.props;
+---
+
+{venues.length > 0 && (
+  <div>
+    <h3 class="font-bold text-gray-900 mb-3">Nearby Venues</h3>
+    <ul class="space-y-3">
+      {venues.map((v) => (
+        <li>
+          <a
+            href={`/venues/${v.address.regionSlug}/${v.address.countySlug}/${v.slug}/`}
+            class="block text-sm hover:text-primary-700"
+          >
+            <span class="font-medium">{v.name}</span>
+            <span class="text-gray-500 block">
+              {v.address.town} · {CATEGORY_LABELS[v.categories[0]] || "Venue"}
+              {v.capacity?.seated && ` · Seats ${v.capacity.seated}`}
+            </span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </div>
+)}

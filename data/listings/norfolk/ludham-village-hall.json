@@ -1,0 +1,62 @@
+{
+  "id": "vh-010",
+  "name": "Ludham Village Hall",
+  "slug": "ludham-village-hall",
+  "charityNumber": "305012",
+  "address": {
+    "street": "Catfield Road",
+    "town": "Ludham",
+    "county": "Norfolk",
+    "countySlug": "norfolk",
+    "postcode": "NR29 5QG",
+    "region": "East of England",
+    "regionSlug": "east-of-england"
+  },
+  "coordinates": {
+    "lat": 52.7142,
+    "lng": 1.5223
+  },
+  "categories": [
+    "village-hall"
+  ],
+  "suitableFor": [
+    "parties",
+    "meetings",
+    "classes",
+    "children-parties",
+    "fundraisers"
+  ],
+  "description": "Ludham Village Hall sits at the heart of the Norfolk Broads, in a village that serves as a popular base for boating holidays and nature exploration. The hall on Catfield Road provides a versatile community space that serves both residents and the many visitors drawn to this waterways village.\n\nThe main hall seats 65 and features a level-access entrance, modern kitchen facilities, and efficient heating. Its practical layout suits everything from parish council meetings to birthday celebrations. The adjacent playing field can be used in conjunction with hall hire for summer events, fetes, and outdoor activities.\n\nLudham is surrounded by some of the Broads' finest landscapes. How Hill Nature Reserve, with its stunning marshes and Edwardian house, is a mile away. The ruins of St Benet's Abbey on the River Bure are accessible by footpath. Ludham Bridge, where boats can be hired, is a short walk south of the village.\n\nThe hall is 14 miles northeast of Norwich via the A1062. A car park adjacent to the playing field provides 25 spaces. The village has a well-stocked shop, post office, and two pubs, making it self-sufficient for event catering needs.",
+  "shortDescription": "Community hall in the heart of the Norfolk Broads, seating 65 with adjacent playing field.",
+  "capacity": {
+    "seated": 65,
+    "standing": 95
+  },
+  "facilities": [
+    "kitchen",
+    "parking",
+    "wheelchair-access",
+    "heating",
+    "toilets",
+    "garden"
+  ],
+  "hireRates": {
+    "hourly": "£10-£13",
+    "halfDay": "£38-£50",
+    "fullDay": "£75-£100"
+  },
+  "contact": {
+    "email": "bookings@ludhamvillagehall.co.uk"
+  },
+  "nearbyLandmarks": [
+    "How Hill Nature Reserve (1 mile)",
+    "Norfolk Broads (adjacent)",
+    "St Benet's Abbey (2 miles)"
+  ],
+  "transportLinks": "14 miles from Norwich via A1062. Limited bus service.",
+  "parkingInfo": "Car park with 25 spaces adjacent to playing field.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

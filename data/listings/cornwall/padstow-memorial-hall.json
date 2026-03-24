@@ -1,0 +1,63 @@
+{
+  "id": "vh-028",
+  "name": "Padstow Memorial Hall",
+  "slug": "padstow-memorial-hall",
+  "charityNumber": "309234",
+  "address": {
+    "street": "Station Road",
+    "town": "Padstow",
+    "county": "Cornwall",
+    "countySlug": "cornwall",
+    "postcode": "PL28 8DA",
+    "region": "South West",
+    "regionSlug": "south-west"
+  },
+  "coordinates": {
+    "lat": 50.5425,
+    "lng": -4.9371
+  },
+  "categories": [
+    "memorial-hall"
+  ],
+  "suitableFor": [
+    "parties",
+    "meetings",
+    "classes",
+    "fitness",
+    "children-parties",
+    "fundraisers"
+  ],
+  "description": "Padstow Memorial Hall sits in the harbour town made famous by Rick Stein's restaurants and the annual Obby Oss May Day celebration. The hall on Station Road is a short walk from the working fishing harbour and the start of the Camel Trail cycle path to Wadebridge and Bodmin.\n\nThe main hall seats 75 and is a workhorse venue for the local community, hosting everything from Zumba classes and children's parties to charity fundraisers and the Christmas pantomine. A secondary room seats 25. The kitchen is well-equipped, and the hall has been updated with modern heating and accessible facilities.\n\nPadstow's food scene extends well beyond Stein — Paul Ainsworth's restaurants and numerous seafood cafes make catering for events straightforward. The town's beaches (Harlyn Bay, Trevone, Constantine Bay) are within easy reach, and the Saints Way walking route passes through.\n\nBodmin Parkway station, with direct trains to London Paddington, is 14 miles away. The Camel Trail provides a flat cycling route to Wadebridge (5 miles). Padstow's main car park is on Station Road, adjacent to the hall.",
+  "shortDescription": "Community memorial hall in harbour-side Padstow, seating 75 with kitchen and accessible facilities.",
+  "capacity": {
+    "seated": 75,
+    "standing": 110
+  },
+  "facilities": [
+    "kitchen",
+    "parking",
+    "wheelchair-access",
+    "heating",
+    "toilets",
+    "disabled-toilets"
+  ],
+  "hireRates": {
+    "hourly": "£12-£16",
+    "halfDay": "£45-£60",
+    "fullDay": "£90-£120"
+  },
+  "contact": {
+    "email": "hire@padstowmemorialhall.org.uk"
+  },
+  "nearbyLandmarks": [
+    "Padstow Harbour (0.3 miles)",
+    "Camel Trail (adjacent)",
+    "Harlyn Bay (2 miles)"
+  ],
+  "transportLinks": "Bodmin Parkway station 14 miles. Bus services to Bodmin and Newquay.",
+  "parkingInfo": "Large pay-and-display car park on Station Road.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

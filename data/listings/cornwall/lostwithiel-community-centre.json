@@ -1,0 +1,65 @@
+{
+  "id": "vh-030",
+  "name": "Lostwithiel Community Centre",
+  "slug": "lostwithiel-community-centre",
+  "charityNumber": "309678",
+  "address": {
+    "street": "Liddicoat Road",
+    "town": "Lostwithiel",
+    "county": "Cornwall",
+    "countySlug": "cornwall",
+    "postcode": "PL22 0HE",
+    "region": "South West",
+    "regionSlug": "south-west"
+  },
+  "coordinates": {
+    "lat": 50.4051,
+    "lng": -4.6676
+  },
+  "categories": [
+    "community-centre"
+  ],
+  "suitableFor": [
+    "parties",
+    "meetings",
+    "classes",
+    "fitness",
+    "workshops",
+    "children-parties"
+  ],
+  "description": "Lostwithiel Community Centre is a modern, purpose-built facility serving this small but characterful town on the River Fowey. Often called Cornwall's antique capital, Lostwithiel's Fore Street is lined with antique shops, curiosity dealers, and independent cafes that give it a distinctive creative atmosphere.\n\nThe centre offers a spacious main hall seating 80 with a sprung floor popular with dance and fitness groups. Two additional meeting rooms (seating 20 and 12) allow multiple simultaneous bookings. The kitchen is fitted to catering standard with stainless steel surfaces and a commercial dishwasher. All areas are fully accessible.\n\nLostwithiel was the medieval capital of Cornwall, and Restormel Castle — one of the best-preserved Norman motte-and-bailey castles in England — overlooks the town from a wooded hilltop. The town hosts a popular carnival in July and a lantern parade in December.\n\nLostwithiel has its own railway station with direct services to Plymouth and Penzance, and connections to London via Par. The A390 passes through town. The centre has a car park with 30 spaces.",
+  "shortDescription": "Modern community centre in Lostwithiel, Cornwall's antique capital, with sprung-floor hall seating 80.",
+  "capacity": {
+    "seated": 80,
+    "standing": 120
+  },
+  "facilities": [
+    "commercial-kitchen",
+    "parking",
+    "wheelchair-access",
+    "heating",
+    "toilets",
+    "disabled-toilets",
+    "wifi"
+  ],
+  "hireRates": {
+    "hourly": "£14-£18",
+    "halfDay": "£50-£70",
+    "fullDay": "£100-£140",
+    "notes": "Meeting rooms from £8/hour."
+  },
+  "contact": {
+    "email": "bookings@lostwithielcc.org.uk"
+  },
+  "nearbyLandmarks": [
+    "Restormel Castle (0.5 miles)",
+    "River Fowey (adjacent)",
+    "Eden Project (6 miles)"
+  ],
+  "transportLinks": "Lostwithiel station on mainline. Plymouth 30 miles.",
+  "parkingInfo": "Dedicated car park with 30 spaces.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

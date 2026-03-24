@@ -1,0 +1,42 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import BreadcrumbNav from "../../components/BreadcrumbNav.astro";
+import { getCollection, render } from "astro:content";
+import { canonicalUrl } from "../../utils/seo";
+
+export async function getStaticPaths() {
+  const guides = await getCollection("guides");
+  return guides.map((guide) => ({
+    params: { slug: guide.id },
+    props: { guide },
+  }));
+}
+
+const { guide } = Astro.props;
+const { Content } = await render(guide);
+const canonical = canonicalUrl(`/guides/${guide.id}/`);
+---
+
+<BaseLayout
+  title={`${guide.data.title} | VenueHalls`}
+  description={guide.data.description}
+  canonical={canonical}
+>
+  <div class="max-w-3xl mx-auto px-4 py-8">
+    <BreadcrumbNav crumbs={[
+      { label: "Guides", href: "/guides/" },
+      { label: guide.data.title },
+    ]} />
+
+    <article>
+      <h1 class="text-3xl font-bold text-gray-900 mb-2">{guide.data.title}</h1>
+      <p class="text-sm text-gray-400 mb-8">
+        {new Date(guide.data.pubDate).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}
+        {guide.data.author && ` · ${guide.data.author}`}
+      </p>
+      <div class="prose prose-gray max-w-none">
+        <Content />
+      </div>
+    </article>
+  </div>
+</BaseLayout>

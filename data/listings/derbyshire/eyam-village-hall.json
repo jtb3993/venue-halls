@@ -1,0 +1,60 @@
+{
+  "id": "vh-041",
+  "name": "Eyam Village Hall",
+  "slug": "eyam-village-hall",
+  "charityNumber": "313234",
+  "address": {
+    "street": "Hawkhill Road",
+    "town": "Eyam",
+    "county": "Derbyshire",
+    "countySlug": "derbyshire",
+    "postcode": "S32 5QP",
+    "region": "East Midlands",
+    "regionSlug": "east-midlands"
+  },
+  "coordinates": {
+    "lat": 53.2845,
+    "lng": -1.6702
+  },
+  "categories": [
+    "village-hall"
+  ],
+  "suitableFor": [
+    "meetings",
+    "classes",
+    "workshops",
+    "fundraisers",
+    "exhibitions"
+  ],
+  "description": "Eyam Village Hall serves the 'Plague Village' — one of England's most historically significant settlements. In 1665, villagers chose to quarantine themselves to prevent the spread of bubonic plague, a selfless act that has made Eyam a place of pilgrimage and fascination ever since.\n\nThe stone-built hall on Hawkhill Road seats 60 and provides a functional space for the village's active community. The Eyam Museum next door tells the plague story, and the hall is often used for heritage talks and educational events. A kitchen and basic facilities support regular bookings and private hire.\n\nThe village's plague cottages, boundary stones, and Saxon cross are all within walking distance. Eyam is in the Peak District between Bakewell and Hathersage, surrounded by limestone dales and gritstone edges. Monsal Trail, a popular cycling and walking route along a former railway line, is accessible from nearby Great Longstone.\n\nSheffield is 12 miles east, and Grindleford station on the Hope Valley Line (trains to Sheffield and Manchester) is 3 miles south. A small car park adjoins the hall.",
+  "shortDescription": "Stone-built hall in historic Eyam, the Plague Village, seating 60 in the heart of the Peak District.",
+  "capacity": {
+    "seated": 60,
+    "standing": 85
+  },
+  "facilities": [
+    "kitchen",
+    "parking",
+    "heating",
+    "toilets"
+  ],
+  "hireRates": {
+    "hourly": "£10-£14",
+    "halfDay": "£38-£50",
+    "fullDay": "£75-£100"
+  },
+  "contact": {
+    "email": "bookings@eyamvillagehall.org.uk"
+  },
+  "nearbyLandmarks": [
+    "Eyam Museum (adjacent)",
+    "Monsal Trail (2 miles)",
+    "Peak District (in)"
+  ],
+  "transportLinks": "Grindleford station 3 miles. Sheffield 12 miles.",
+  "parkingInfo": "Small car park adjacent to hall.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

@@ -1,0 +1,64 @@
+{
+  "id": "vh-003",
+  "name": "Topsham Community Hall",
+  "slug": "topsham-community-hall",
+  "charityNumber": "302456",
+  "address": {
+    "street": "Fore Street",
+    "town": "Topsham",
+    "county": "Devon",
+    "countySlug": "devon",
+    "postcode": "EX3 0HF",
+    "region": "South West",
+    "regionSlug": "south-west"
+  },
+  "coordinates": {
+    "lat": 50.6868,
+    "lng": -3.4641
+  },
+  "categories": [
+    "community-centre"
+  ],
+  "suitableFor": [
+    "parties",
+    "meetings",
+    "classes",
+    "fitness",
+    "workshops",
+    "children-parties"
+  ],
+  "description": "Topsham Community Hall occupies a prime position on the historic Fore Street of this attractive estuary town, four miles southeast of Exeter. Topsham's Dutch-influenced architecture and thriving food scene — including the renowned Salutation Inn — make it one of Devon's most appealing small towns, and the community hall reflects that quality.\n\nThe modern, purpose-built facility replaced the old hall in 2015 and features a bright, airy main room seating 60, with a sprung floor that makes it particularly popular with dance and fitness groups. Floor-to-ceiling windows along one side provide views over the rooftops toward the Exe Estuary.\n\nA second, smaller meeting room accommodates 20 and is ideal for committee meetings, art classes, or small workshops. The commercial-grade kitchen opens directly into the main hall via a serving hatch, simplifying catering for events. The building is fully accessible, with level entry, a hearing loop, and accessible toilets.\n\nTopsham is well connected: regular trains run to Exeter St David's (7 minutes), and cycle paths along the Exe Estuary Trail connect to Exeter and Exmouth. The RSPB Bowling Green Marsh reserve is a short walk away, popular with birdwatchers. Street parking on Fore Street is limited, but the Holman Way car park is five minutes on foot.",
+  "shortDescription": "Modern community hall in historic Topsham, with sprung floor, commercial kitchen, and estuary town setting.",
+  "capacity": {
+    "seated": 60,
+    "standing": 90
+  },
+  "facilities": [
+    "commercial-kitchen",
+    "wheelchair-access",
+    "heating",
+    "toilets",
+    "disabled-toilets",
+    "wifi"
+  ],
+  "hireRates": {
+    "hourly": "£16-£22",
+    "halfDay": "£60-£85",
+    "fullDay": "£120-£170",
+    "notes": "Small meeting room available at £10/hour."
+  },
+  "contact": {
+    "email": "info@topsham-community-hall.org.uk"
+  },
+  "nearbyLandmarks": [
+    "Exe Estuary Trail (adjacent)",
+    "RSPB Bowling Green Marsh (0.5 miles)",
+    "Exeter (4 miles)"
+  ],
+  "transportLinks": "Train to Topsham station (5-minute walk). Regular buses from Exeter.",
+  "parkingInfo": "Holman Way public car park, 5-minute walk. Limited street parking.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

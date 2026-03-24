@@ -1,0 +1,50 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import BreadcrumbNav from "../../../components/BreadcrumbNav.astro";
+import { getUniqueRegions, getUniqueCounties } from "../../../utils/venues";
+import { regionTitle, regionDescription, canonicalUrl } from "../../../utils/seo";
+
+export async function getStaticPaths() {
+  const regions = getUniqueRegions();
+  return regions.map((region) => ({
+    params: { region: region.slug },
+    props: { region },
+  }));
+}
+
+const { region } = Astro.props;
+const counties = getUniqueCounties().filter((c) => c.regionSlug === region.slug);
+const canonical = canonicalUrl(`/venues/${region.slug}/`);
+---
+
+<BaseLayout
+  title={regionTitle(region.name)}
+  description={regionDescription(region.name, region.venueCount)}
+  canonical={canonical}
+>
+  <div class="max-w-6xl mx-auto px-4 py-8">
+    <BreadcrumbNav crumbs={[
+      { label: "Venues", href: "/venues/" },
+      { label: region.name },
+    ]} />
+
+    <h1 class="text-3xl font-bold text-gray-900 mb-2">
+      Village Halls & Venues in {region.name}
+    </h1>
+    <p class="text-gray-500 mb-8">
+      Browse {region.venueCount} venues across {counties.length} count{counties.length !== 1 ? "ies" : "y"} in {region.name}.
+    </p>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+      {counties.map((county) => (
+        <a
+          href={`/venues/${region.slug}/${county.slug}/`}
+          class="block bg-white border border-gray-200 rounded-lg p-5 hover:border-primary-400 hover:shadow-md transition-all"
+        >
+          <h2 class="font-bold text-gray-900 mb-1">{county.name}</h2>
+          <p class="text-sm text-gray-500">{county.count} venue{county.count !== 1 ? "s" : ""}</p>
+        </a>
+      ))}
+    </div>
+  </div>
+</BaseLayout>

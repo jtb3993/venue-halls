@@ -1,0 +1,62 @@
+{
+  "id": "vh-021",
+  "name": "Montacute Village Hall",
+  "slug": "montacute-village-hall",
+  "charityNumber": "307456",
+  "address": {
+    "street": "South Street",
+    "town": "Montacute",
+    "county": "Somerset",
+    "countySlug": "somerset",
+    "postcode": "TA15 6XD",
+    "region": "South West",
+    "regionSlug": "south-west"
+  },
+  "coordinates": {
+    "lat": 50.951,
+    "lng": -2.719
+  },
+  "categories": [
+    "village-hall"
+  ],
+  "suitableFor": [
+    "parties",
+    "meetings",
+    "classes",
+    "fitness",
+    "workshops"
+  ],
+  "description": "Montacute Village Hall serves a golden-stone village dominated by Montacute House, one of the finest Elizabethan mansions in England and home to the National Portrait Gallery's Tudor collection. The hall on South Street is built from the same Ham Hill stone that gives the village its distinctive warm glow.\n\nThe main hall seats 60 in a bright, well-maintained space with a practical kitchen and modern heating. The hall is popular for regular fitness classes, art groups, and private celebrations. A small garden to the rear provides outdoor space for summer events.\n\nSt Michael's Hill, topped by a medieval tower, rises above the village and offers panoramic views across South Somerset. The village has an excellent pub (The Phelips Arms), a community shop, and is surrounded by gentle countryside ideal for walking and cycling.\n\nYeovil is 4 miles south with direct rail services to London Waterloo. The A303 is 3 miles to the north, providing access to the M3 and London. A small car park behind the hall accommodates 15 vehicles.",
+  "shortDescription": "Ham stone village hall in Montacute beside the Elizabethan mansion, seating 60 with garden.",
+  "capacity": {
+    "seated": 60,
+    "standing": 85
+  },
+  "facilities": [
+    "kitchen",
+    "parking",
+    "wheelchair-access",
+    "heating",
+    "toilets",
+    "garden"
+  ],
+  "hireRates": {
+    "hourly": "£10-£14",
+    "halfDay": "£38-£50",
+    "fullDay": "£75-£100"
+  },
+  "contact": {
+    "email": "bookings@montacutevh.org.uk"
+  },
+  "nearbyLandmarks": [
+    "Montacute House (0.3 miles)",
+    "St Michael's Hill (0.2 miles)",
+    "Yeovil (4 miles)"
+  ],
+  "transportLinks": "Yeovil station 4 miles. A303 is 3 miles north.",
+  "parkingInfo": "Car park behind hall with 15 spaces.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

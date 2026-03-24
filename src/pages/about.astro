@@ -1,0 +1,44 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { canonicalUrl } from "../utils/seo";
+import { getAllVenues, getUniqueCounties } from "../utils/venues";
+
+const totalVenues = getAllVenues().length;
+const totalCounties = getUniqueCounties().length;
+---
+
+<BaseLayout
+  title="About VenueHalls — UK Village Hall & Community Venue Directory"
+  description="VenueHalls is the UK's directory of village halls, community centres, and venues for hire. Learn about our mission and data sources."
+  canonical={canonicalUrl("/about/")}
+>
+  <div class="max-w-3xl mx-auto px-4 py-12">
+    <h1 class="text-3xl font-bold text-gray-900 mb-6">About VenueHalls</h1>
+
+    <div class="prose prose-gray max-w-none">
+      <p>
+        VenueHalls is a free directory of village halls, community centres, church halls, and other venues available for hire across England. Our mission is to make it easy for anyone to find the right venue for their event, whether that's a wedding reception, birthday party, fitness class, or community meeting.
+      </p>
+
+      <h2>Our Data</h2>
+      <p>
+        We currently list <strong>{totalVenues} venues</strong> across <strong>{totalCounties} counties</strong>. Our data comes from public sources including the Charity Commission for England and Wales, local authority open data, and direct submissions from venue managers.
+      </p>
+      <p>
+        Each venue listing includes location details, facilities, capacity information, and hire rates where available. We generate unique descriptive content for each venue incorporating local context, nearby landmarks, and practical information for hirers.
+      </p>
+
+      <h2>For Venue Managers</h2>
+      <p>
+        If you manage a village hall or community venue, your listing may already be on VenueHalls. You can claim and update your listing for free by contacting us with your venue name and charity number (if applicable). We also offer featured listings for venues that want greater visibility.
+      </p>
+
+      <h2>Data Sources</h2>
+      <ul>
+        <li>Charity Commission for England and Wales — Full register of registered charities</li>
+        <li>postcodes.io — UK postcode geocoding</li>
+        <li>Individual venue websites and community submissions</li>
+      </ul>
+    </div>
+  </div>
+</BaseLayout>

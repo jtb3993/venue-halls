@@ -1,0 +1,60 @@
+{
+  "id": "vh-007",
+  "name": "Cley Village Hall",
+  "slug": "cley-village-hall",
+  "charityNumber": "304389",
+  "address": {
+    "street": "The Fairstead",
+    "town": "Cley-next-the-Sea",
+    "county": "Norfolk",
+    "countySlug": "norfolk",
+    "postcode": "NR25 7RJ",
+    "region": "East of England",
+    "regionSlug": "east-of-england"
+  },
+  "coordinates": {
+    "lat": 52.9545,
+    "lng": 1.0567
+  },
+  "categories": [
+    "village-hall"
+  ],
+  "suitableFor": [
+    "meetings",
+    "classes",
+    "exhibitions",
+    "workshops",
+    "concerts"
+  ],
+  "description": "Cley Village Hall serves the small but vibrant community of Cley-next-the-Sea on the North Norfolk coast. This flint-built hall, characteristic of the region's architecture, sits just back from the coastal road in a village renowned for its birdwatching and artistic heritage.\n\nThe intimate main hall seats 50, making it ideal for talks, art exhibitions, and chamber music concerts. Cley is home to NWT Cley Marshes, one of the UK's most important nature reserves, and the hall regularly hosts natural history talks and photography workshops that draw visitors from across the county.\n\nThe village's famous smokehouse, pottery studios, and windmill provide a distinctive backdrop for events. The hall's kitchen, while modest, is well-maintained and suitable for preparing refreshments. Heating has been upgraded with an efficient system that keeps the stone building comfortable year-round.\n\nCley is on the A149 coast road between Sheringham and Wells-next-the-Sea. The Coasthopper bus service stops directly outside. Parking is available on The Fairstead and in the village car park. The hall is at ground level with step-free access.",
+  "shortDescription": "Flint-built village hall in Cley-next-the-Sea, seating 50, popular for nature talks and exhibitions.",
+  "capacity": {
+    "seated": 50,
+    "standing": 70
+  },
+  "facilities": [
+    "kitchen",
+    "heating",
+    "toilets",
+    "wheelchair-access"
+  ],
+  "hireRates": {
+    "hourly": "£10-£14",
+    "halfDay": "£38-£50",
+    "fullDay": "£75-£100"
+  },
+  "contact": {
+    "email": "info@cleyvillagehall.co.uk"
+  },
+  "nearbyLandmarks": [
+    "NWT Cley Marshes (0.5 miles)",
+    "Cley Windmill (0.3 miles)",
+    "Blakeney Point (3 miles)"
+  ],
+  "transportLinks": "Coasthopper bus stops outside. Sheringham station 8 miles.",
+  "parkingInfo": "Village car park and on-street parking on The Fairstead.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

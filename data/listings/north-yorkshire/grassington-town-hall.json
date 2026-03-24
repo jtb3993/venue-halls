@@ -1,0 +1,61 @@
+{
+  "id": "vh-025",
+  "name": "Grassington Town Hall",
+  "slug": "grassington-town-hall",
+  "charityNumber": "308456",
+  "address": {
+    "street": "The Square",
+    "town": "Grassington",
+    "county": "North Yorkshire",
+    "countySlug": "north-yorkshire",
+    "postcode": "BD23 5AQ",
+    "region": "Yorkshire and the Humber",
+    "regionSlug": "yorkshire-and-the-humber"
+  },
+  "coordinates": {
+    "lat": 54.0712,
+    "lng": -1.9918
+  },
+  "categories": [
+    "town-hall"
+  ],
+  "suitableFor": [
+    "meetings",
+    "classes",
+    "concerts",
+    "exhibitions",
+    "workshops",
+    "corporate"
+  ],
+  "description": "Grassington Town Hall stands at the top of the cobbled Market Square in Upper Wharfedale, at the heart of the Yorkshire Dales National Park. The stone-built hall serves as both community venue and focal point for Grassington Festival, one of the Dales' most respected arts events.\n\nThe first-floor main hall seats 80 and features fine views over the village rooftops to the surrounding fells. A ground-floor meeting room accommodates 25. Both spaces are heated and well-maintained, and a kitchen serves the upper hall. The Town Hall hosts regular events including concerts, talks, and film screenings.\n\nGrassington is the main settlement in Upper Wharfedale, with a good selection of pubs, cafes, and outdoor equipment shops. Linton Falls and the stepping stones across the Wharfe are a short walk south. The Dales Way long-distance path passes nearby, and the limestone scenery of Malham Cove and Gordale Scar is within easy driving distance.\n\nSkipton, with its castle and railway station (Leeds in 40 minutes), is 9 miles south. The Dales Bus network provides seasonal services.",
+  "shortDescription": "Stone town hall overlooking Grassington's cobbled square in the Yorkshire Dales, seating 80.",
+  "capacity": {
+    "seated": 80,
+    "standing": 110
+  },
+  "facilities": [
+    "kitchen",
+    "heating",
+    "toilets",
+    "projector"
+  ],
+  "hireRates": {
+    "hourly": "£14-£20",
+    "halfDay": "£55-£75",
+    "fullDay": "£110-£150"
+  },
+  "contact": {
+    "email": "info@grassingtontownhall.co.uk"
+  },
+  "nearbyLandmarks": [
+    "Yorkshire Dales National Park (in)",
+    "Linton Falls (0.5 miles)",
+    "Skipton (9 miles)"
+  ],
+  "transportLinks": "Skipton station 9 miles (trains to Leeds). Dales Bus seasonal services.",
+  "parkingInfo": "National Park pay-and-display car park, 2-minute walk.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

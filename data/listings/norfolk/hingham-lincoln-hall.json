@@ -1,0 +1,62 @@
+{
+  "id": "vh-009",
+  "name": "Hingham Lincoln Hall",
+  "slug": "hingham-lincoln-hall",
+  "charityNumber": "304789",
+  "address": {
+    "street": "Church Street",
+    "town": "Hingham",
+    "county": "Norfolk",
+    "countySlug": "norfolk",
+    "postcode": "NR9 4HT",
+    "region": "East of England",
+    "regionSlug": "east-of-england"
+  },
+  "coordinates": {
+    "lat": 52.579,
+    "lng": 1.0845
+  },
+  "categories": [
+    "memorial-hall"
+  ],
+  "suitableFor": [
+    "parties",
+    "meetings",
+    "classes",
+    "fitness",
+    "workshops"
+  ],
+  "description": "Hingham Lincoln Hall is named for the town's historic connection to Abraham Lincoln, whose ancestors emigrated from this Norfolk market town to Massachusetts. The memorial hall, built in 1932, stands on Church Street near the impressive St Andrew's Church, whose tower is visible for miles across the surrounding farmland.\n\nThe main hall provides a practical, well-maintained space seating 75 with a small raised platform at one end. It is popular with local fitness groups, dance classes, and for private hire celebrations. The hall's modest but functional kitchen makes it easy to cater for events, and the recent addition of double glazing and modern heating has improved comfort significantly.\n\nHingham's Georgian Market Place is one of the finest in Norfolk, and the town has a good selection of pubs, a bakery, and independent shops. The town sits 14 miles west of Norwich in attractive rolling countryside, making it a peaceful setting for events away from the bustle of the city.\n\nA car park behind the hall accommodates 20 vehicles. The hall has step-free access at the main entrance and accessible toilet facilities.",
+  "shortDescription": "Memorial hall in historic Hingham, seating 75 with car park and accessible facilities.",
+  "capacity": {
+    "seated": 75,
+    "standing": 110
+  },
+  "facilities": [
+    "kitchen",
+    "parking",
+    "wheelchair-access",
+    "heating",
+    "toilets",
+    "disabled-toilets"
+  ],
+  "hireRates": {
+    "hourly": "£10-£14",
+    "halfDay": "£40-£55",
+    "fullDay": "£80-£110"
+  },
+  "contact": {
+    "email": "hire@hinghamlincolnhall.org.uk"
+  },
+  "nearbyLandmarks": [
+    "St Andrew's Church (adjacent)",
+    "Hingham Market Place (0.1 miles)",
+    "Norwich (14 miles)"
+  ],
+  "transportLinks": "14 miles from Norwich. Bus service to Norwich and Wymondham.",
+  "parkingInfo": "Car park behind the hall with 20 spaces.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

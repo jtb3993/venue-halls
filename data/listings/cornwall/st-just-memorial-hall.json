@@ -1,0 +1,64 @@
+{
+  "id": "vh-027",
+  "name": "St Just-in-Penwith Memorial Hall",
+  "slug": "st-just-memorial-hall",
+  "charityNumber": "309012",
+  "address": {
+    "street": "Market Square",
+    "town": "St Just",
+    "county": "Cornwall",
+    "countySlug": "cornwall",
+    "postcode": "TR19 7HX",
+    "region": "South West",
+    "regionSlug": "south-west"
+  },
+  "coordinates": {
+    "lat": 50.1224,
+    "lng": -5.6829
+  },
+  "categories": [
+    "memorial-hall"
+  ],
+  "suitableFor": [
+    "concerts",
+    "parties",
+    "meetings",
+    "classes",
+    "exhibitions",
+    "workshops"
+  ],
+  "description": "St Just Memorial Hall is the cultural heart of this former mining town near Land's End. The granite-built hall on Market Square has been a venue for community events since it was erected to honour the fallen of the First World War, and today it hosts one of Cornwall's most vibrant live music scenes.\n\nThe main hall seats 85 with a proper stage, professional lighting rig, and good acoustics that have attracted touring musicians and theatre companies. The Cape Cornwall Club and local folk sessions make regular use of the space. A smaller meeting room seats 20, and the kitchen is equipped for event catering.\n\nSt Just is the most westerly town in mainland England, surrounded by a UNESCO World Heritage mining landscape. Cape Cornwall, the only cape in England, is a mile to the west. The Tin Coast section of the South West Coast Path passes through dramatic clifftop scenery nearby, and the Minack Theatre at Porthcurno is 5 miles south.\n\nPenzance, with its railway terminus (direct sleeper service to London Paddington), is 7 miles east. Parking is available around Market Square.",
+  "shortDescription": "Granite memorial hall in St Just near Land's End, seating 85 with stage and professional lighting.",
+  "capacity": {
+    "seated": 85,
+    "standing": 120
+  },
+  "facilities": [
+    "kitchen",
+    "stage",
+    "sound-system",
+    "heating",
+    "toilets",
+    "projector"
+  ],
+  "hireRates": {
+    "hourly": "£12-£16",
+    "halfDay": "£45-£60",
+    "fullDay": "£90-£120",
+    "notes": "Lighting and sound equipment hire available separately."
+  },
+  "contact": {
+    "email": "hall@stjustmemorialhall.org.uk"
+  },
+  "nearbyLandmarks": [
+    "Cape Cornwall (1 mile)",
+    "Land's End (5 miles)",
+    "Minack Theatre (5 miles)"
+  ],
+  "transportLinks": "Penzance station 7 miles. First Bus service to Penzance.",
+  "parkingInfo": "Parking around Market Square. Limited spaces.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

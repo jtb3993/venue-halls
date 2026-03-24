@@ -1,0 +1,61 @@
+{
+  "id": "vh-046",
+  "name": "Corfe Castle Village Hall",
+  "slug": "corfe-castle-village-hall",
+  "charityNumber": "315012",
+  "address": {
+    "street": "East Street",
+    "town": "Corfe Castle",
+    "county": "Dorset",
+    "countySlug": "dorset",
+    "postcode": "BH20 5EE",
+    "region": "South West",
+    "regionSlug": "south-west"
+  },
+  "coordinates": {
+    "lat": 50.6395,
+    "lng": -2.0571
+  },
+  "categories": [
+    "village-hall"
+  ],
+  "suitableFor": [
+    "parties",
+    "meetings",
+    "classes",
+    "workshops",
+    "fundraisers"
+  ],
+  "description": "Corfe Castle Village Hall sits beneath one of England's most dramatic castle ruins — the shattered towers of Corfe Castle rise above the village on a natural chalk ridge, creating a skyline recognisable across Dorset. The village of grey Purbeck stone cottages fills the gap in the Purbeck Hills.\n\nThe hall seats 65 in a well-maintained space on East Street, with a kitchen and accessible facilities. It serves a community that swells significantly with tourists in summer — the castle, the Swanage Railway heritage steam line, and the Isle of Purbeck's beaches draw visitors year-round.\n\nThe Jurassic Coast World Heritage Site is a short drive south, with beaches at Studland, Swanage, and the famous Durdle Door within easy reach. The Purbeck Hills provide excellent walking, and the village is on the Purbeck Way long-distance path.\n\nWareham station is 5 miles north with services to Bournemouth and London Waterloo. The Swanage Railway runs from Corfe Castle station to Norden and Swanage. A National Trust car park below the castle provides parking.",
+  "shortDescription": "Village hall beneath the dramatic ruins of Corfe Castle, seating 65 on the Isle of Purbeck.",
+  "capacity": {
+    "seated": 65,
+    "standing": 95
+  },
+  "facilities": [
+    "kitchen",
+    "wheelchair-access",
+    "heating",
+    "toilets",
+    "disabled-toilets"
+  ],
+  "hireRates": {
+    "hourly": "£10-£14",
+    "halfDay": "£38-£50",
+    "fullDay": "£75-£100"
+  },
+  "contact": {
+    "email": "bookings@corfecastlevh.org.uk"
+  },
+  "nearbyLandmarks": [
+    "Corfe Castle (0.1 miles)",
+    "Jurassic Coast (3 miles)",
+    "Swanage Railway (0.2 miles)"
+  ],
+  "transportLinks": "Wareham station 5 miles. Swanage Railway from Corfe Castle station.",
+  "parkingInfo": "National Trust car park below castle.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

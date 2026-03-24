@@ -1,0 +1,65 @@
+{
+  "id": "vh-017",
+  "name": "Goudhurst Village Hall",
+  "slug": "goudhurst-village-hall",
+  "charityNumber": "306456",
+  "address": {
+    "street": "Balcombes Hill",
+    "town": "Goudhurst",
+    "county": "Kent",
+    "countySlug": "kent",
+    "postcode": "TN17 1AL",
+    "region": "South East",
+    "regionSlug": "south-east"
+  },
+  "coordinates": {
+    "lat": 51.1118,
+    "lng": 0.4522
+  },
+  "categories": [
+    "village-hall"
+  ],
+  "suitableFor": [
+    "weddings",
+    "parties",
+    "meetings",
+    "classes",
+    "fitness",
+    "concerts"
+  ],
+  "description": "Goudhurst Village Hall stands in one of the Weald of Kent's most dramatically positioned villages, perched on a hilltop with panoramic views across hop gardens and oast houses to the South Downs. The village, with its fine medieval church and weatherboarded houses, attracts visitors throughout the year.\n\nThe hall provides a well-proportioned main room seating 90, complemented by a committee room for 15. A full refurbishment in 2020 brought new flooring, modern lighting, and acoustic improvements that have made the hall popular for concerts and film screenings as well as traditional community events.\n\nThe kitchen is equipped to catering standard, and a licensed bar can be arranged for evening functions. French doors open onto a small terrace that takes advantage of the village's elevated position. The hall has level access and disabled facilities.\n\nGoudhurst is in the heart of the High Weald AONB, surrounded by vineyards (including Lamberhurst), gardens (Bedgebury Pinetum, Sissinghurst Castle Garden), and walking routes. Tunbridge Wells is 10 miles west, and Maidstone is 14 miles north. Paddock Wood station, with services to London Bridge, is 5 miles away.",
+  "shortDescription": "Hilltop village hall in Goudhurst with Weald views, seating 90 with terrace and refurbished facilities.",
+  "capacity": {
+    "seated": 90,
+    "standing": 130
+  },
+  "facilities": [
+    "kitchen",
+    "parking",
+    "wheelchair-access",
+    "heating",
+    "toilets",
+    "disabled-toilets",
+    "bar",
+    "garden"
+  ],
+  "hireRates": {
+    "hourly": "£14-£18",
+    "halfDay": "£50-£70",
+    "fullDay": "£100-£140"
+  },
+  "contact": {
+    "email": "bookings@gourdhurstvillagehall.co.uk"
+  },
+  "nearbyLandmarks": [
+    "Bedgebury Pinetum (3 miles)",
+    "Sissinghurst Castle Garden (5 miles)",
+    "High Weald AONB (in)"
+  ],
+  "transportLinks": "Paddock Wood station 5 miles. Tunbridge Wells 10 miles.",
+  "parkingInfo": "Car park with 20 spaces on Balcombes Hill.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

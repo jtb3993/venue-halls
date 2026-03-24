@@ -1,0 +1,58 @@
+{
+  "id": "vh-055",
+  "name": "Reach Village Hall",
+  "slug": "reach-village-hall",
+  "charityNumber": "317678",
+  "address": {
+    "street": "Fair Green",
+    "town": "Reach",
+    "county": "Cambridgeshire",
+    "countySlug": "cambridgeshire",
+    "postcode": "CB25 0JD",
+    "region": "East of England",
+    "regionSlug": "east-of-england"
+  },
+  "coordinates": {
+    "lat": 52.2813,
+    "lng": 0.3178
+  },
+  "categories": [
+    "village-hall"
+  ],
+  "suitableFor": [
+    "parties",
+    "meetings",
+    "classes",
+    "workshops"
+  ],
+  "description": "Reach Village Hall overlooks the expansive Fair Green in a small Fenland village with a history that belies its modest size. Reach was an important medieval port — Devil's Dyke, a massive Anglo-Saxon earthwork, terminates here, and the village's annual May Day Fair has been held on the green since 1201, making it one of England's oldest surviving fairs.\n\nThe hall is compact, seating 40, and provides a cosy space for village activities and small private events. A basic kitchen and modern heating keep the hall functional, and its position overlooking the green makes it pleasant in all seasons.\n\nReach sits at the edge of Wicken Fen, the National Trust's oldest nature reserve and a key site in the ambitious Great Fen restoration project. Devil's Dyke provides a remarkable linear walk stretching 7 miles to Woodditton. The village is in the heart of horse-racing country, 5 miles from Newmarket.\n\nCambridge is 10 miles southwest, and Newmarket station (services to Ipswich and Cambridge) is 5 miles east. Street parking is available around the green.",
+  "shortDescription": "Compact hall overlooking Reach's historic Fair Green near Wicken Fen, seating 40.",
+  "capacity": {
+    "seated": 40,
+    "standing": 60
+  },
+  "facilities": [
+    "kitchen",
+    "heating",
+    "toilets"
+  ],
+  "hireRates": {
+    "hourly": "£8-£10",
+    "halfDay": "£28-£38",
+    "fullDay": "£55-£75"
+  },
+  "contact": {
+    "email": "bookings@reachvillagehall.org.uk"
+  },
+  "nearbyLandmarks": [
+    "Wicken Fen (1 mile)",
+    "Devil's Dyke (adjacent)",
+    "Newmarket (5 miles)"
+  ],
+  "transportLinks": "Cambridge 10 miles. Newmarket station 5 miles.",
+  "parkingInfo": "Street parking around Fair Green.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

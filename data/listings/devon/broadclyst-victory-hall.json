@@ -1,0 +1,65 @@
+{
+  "id": "vh-001",
+  "name": "Broadclyst Victory Hall",
+  "slug": "broadclyst-victory-hall",
+  "charityNumber": "300147",
+  "address": {
+    "street": "School Lane",
+    "town": "Broadclyst",
+    "county": "Devon",
+    "countySlug": "devon",
+    "postcode": "EX5 3JR",
+    "region": "South West",
+    "regionSlug": "south-west"
+  },
+  "coordinates": {
+    "lat": 50.7441,
+    "lng": -3.4658
+  },
+  "categories": [
+    "village-hall"
+  ],
+  "suitableFor": [
+    "weddings",
+    "parties",
+    "meetings",
+    "classes",
+    "children-parties",
+    "fundraisers"
+  ],
+  "description": "Broadclyst Victory Hall stands at the heart of one of Devon's most picturesque villages, just six miles northeast of Exeter. Built in 1921 to commemorate the end of the First World War, the hall has been thoughtfully modernised while retaining its distinctive red-brick charm and high ceilings that make it a sought-after venue in the Exe Valley.\n\nThe main hall accommodates up to 120 seated guests or 180 standing, making it an excellent choice for wedding receptions, milestone birthday celebrations, and community fundraisers. A well-equipped kitchen with commercial-grade appliances allows caterers to work efficiently, while the stage area at one end is perfect for live music, theatrical performances, or presentations.\n\nBroadclyst itself is a National Trust village, with the magnificent Killerton House and its parklands just two miles away — a popular spot for pre-event photographs. The village pub, The Red Lion, sits directly opposite the hall for guests seeking refreshments. Free parking for approximately 30 vehicles is available in the adjacent car park, and the hall is fully wheelchair accessible with adapted facilities.\n\nRegular bus services connect Broadclyst to Exeter city centre, and Junction 28 of the M5 is only three miles away, making the hall easily accessible for guests travelling from further afield. Local community groups benefit from reduced hire rates for regular bookings.",
+  "shortDescription": "Historic village hall in the heart of Broadclyst, near Exeter, with stage and kitchen facilities for up to 120 seated guests.",
+  "capacity": {
+    "seated": 120,
+    "standing": 180
+  },
+  "facilities": [
+    "kitchen",
+    "parking",
+    "wheelchair-access",
+    "heating",
+    "toilets",
+    "disabled-toilets",
+    "stage"
+  ],
+  "hireRates": {
+    "hourly": "£14-£20",
+    "halfDay": "£55-£80",
+    "fullDay": "£110-£160",
+    "notes": "Reduced rates for regular bookings and local community groups."
+  },
+  "contact": {
+    "email": "bookings@broadclyst-victory-hall.org.uk"
+  },
+  "nearbyLandmarks": [
+    "Killerton House (2 miles)",
+    "Exeter city centre (6 miles)",
+    "M5 Junction 28 (3 miles)"
+  ],
+  "transportLinks": "Regular bus service from Exeter. M5 Junction 28 is 3 miles away.",
+  "parkingInfo": "Free car park with 30 spaces adjacent to the hall.",
+  "isFeatured": true,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

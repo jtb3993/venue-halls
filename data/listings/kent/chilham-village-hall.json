@@ -1,0 +1,60 @@
+{
+  "id": "vh-015",
+  "name": "Chilham Village Hall",
+  "slug": "chilham-village-hall",
+  "charityNumber": "306012",
+  "address": {
+    "street": "The Square",
+    "town": "Chilham",
+    "county": "Kent",
+    "countySlug": "kent",
+    "postcode": "CT4 8DB",
+    "region": "South East",
+    "regionSlug": "south-east"
+  },
+  "coordinates": {
+    "lat": 51.2298,
+    "lng": 0.9798
+  },
+  "categories": [
+    "village-hall"
+  ],
+  "suitableFor": [
+    "weddings",
+    "parties",
+    "meetings",
+    "exhibitions",
+    "fundraisers"
+  ],
+  "description": "Chilham Village Hall overlooks one of Kent's most photographed village squares, a medieval gem surrounded by half-timbered Tudor houses and flanked by Chilham Castle and the Norman church of St Mary's. The hall's position on this iconic square makes it a uniquely atmospheric venue.\n\nThe main hall seats 75 and retains original features including oak beams and leaded windows. It has been sensitively updated with modern heating, a well-equipped kitchen, and accessible toilet facilities. The intimate character of the space makes it particularly suited to wedding receptions, where the castle gardens and village square provide a spectacular backdrop for photographs.\n\nChilham sits in the Kent Downs AONB, six miles southwest of Canterbury. The North Downs Way national trail passes through the village, and the Great Stour river valley below is popular with walkers. Canterbury's world-famous cathedral is a short drive or bus ride away.\n\nChilham has a railway station on the Ashford to Canterbury line, with connections to London St Pancras via Ashford International's high-speed service. Village parking is limited but a small car park serves visitors.",
+  "shortDescription": "Tudor-era village hall overlooking Chilham's medieval square in the Kent Downs, seating 75.",
+  "capacity": {
+    "seated": 75,
+    "standing": 110
+  },
+  "facilities": [
+    "kitchen",
+    "heating",
+    "toilets",
+    "wheelchair-access"
+  ],
+  "hireRates": {
+    "hourly": "£14-£20",
+    "halfDay": "£55-£75",
+    "fullDay": "£110-£150"
+  },
+  "contact": {
+    "email": "bookings@chilhamvillagehall.org.uk"
+  },
+  "nearbyLandmarks": [
+    "Chilham Castle (adjacent)",
+    "Canterbury (6 miles)",
+    "North Downs Way (through village)"
+  ],
+  "transportLinks": "Chilham station on Ashford-Canterbury line. Canterbury 6 miles.",
+  "parkingInfo": "Small village car park. Limited street parking on The Square.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

@@ -1,0 +1,20 @@
+---
+import type { Facility } from "../utils/types";
+import { FACILITY_LABELS } from "../utils/types";
+
+interface Props {
+  facilities: Facility[];
+}
+
+const { facilities } = Astro.props;
+---
+
+{facilities.length > 0 && (
+  <div class="flex flex-wrap gap-2">
+    {facilities.map((f) => (
+      <span class="inline-block text-xs bg-primary-50 text-primary-800 rounded-full px-3 py-1">
+        {FACILITY_LABELS[f] || f}
+      </span>
+    ))}
+  </div>
+)}

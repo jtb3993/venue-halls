@@ -1,0 +1,62 @@
+{
+  "id": "vh-033",
+  "name": "Southwold Stella Peskett Hall",
+  "slug": "southwold-stella-peskett-hall",
+  "charityNumber": "310456",
+  "address": {
+    "street": "St Edmund's Road",
+    "town": "Southwold",
+    "county": "Suffolk",
+    "countySlug": "suffolk",
+    "postcode": "IP18 6BU",
+    "region": "East of England",
+    "regionSlug": "east-of-england"
+  },
+  "coordinates": {
+    "lat": 52.3267,
+    "lng": 1.6793
+  },
+  "categories": [
+    "community-centre"
+  ],
+  "suitableFor": [
+    "parties",
+    "meetings",
+    "classes",
+    "fitness",
+    "exhibitions"
+  ],
+  "description": "Southwold's Stella Peskett Millennium Hall is a bright, modern venue in this beloved Suffolk seaside town known for its lighthouse, beach huts, pier, and Adnams Brewery. The hall on St Edmund's Road provides a versatile space for both community activities and private hire.\n\nThe main hall seats 65 with a clean, contemporary feel. Floor-to-ceiling windows bring in plenty of light, and the sprung floor suits dance and exercise classes. A fitted kitchen and accessible facilities make the hall practical for a wide range of events. A patio area extends the usable space in summer.\n\nSouthwold's cultural credentials are strong: the annual Latitude Festival at nearby Henham Park draws tens of thousands, the town has a thriving arts scene with several galleries, and Adnams offers brewery tours and tastings. The beach is a short walk east, and the foot ferry to Walberswick — one of Suffolk's prettiest villages — departs from the harbour.\n\nDarsham station (5 miles) has East Suffolk Line services. Ipswich is 30 miles south. Parking is available in the town centre car parks.",
+  "shortDescription": "Modern millennium hall in seaside Southwold, seating 65 with patio and sprung floor.",
+  "capacity": {
+    "seated": 65,
+    "standing": 90
+  },
+  "facilities": [
+    "kitchen",
+    "wheelchair-access",
+    "heating",
+    "toilets",
+    "disabled-toilets",
+    "garden"
+  ],
+  "hireRates": {
+    "hourly": "£14-£18",
+    "halfDay": "£50-£65",
+    "fullDay": "£100-£130"
+  },
+  "contact": {
+    "email": "info@southwoldhall.org.uk"
+  },
+  "nearbyLandmarks": [
+    "Southwold Lighthouse (0.3 miles)",
+    "Southwold Pier (0.4 miles)",
+    "Adnams Brewery (0.2 miles)"
+  ],
+  "transportLinks": "Darsham station 5 miles. Ipswich 30 miles.",
+  "parkingInfo": "Town centre car parks, 3-minute walk.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

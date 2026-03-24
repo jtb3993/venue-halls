@@ -1,0 +1,58 @@
+{
+  "id": "vh-024",
+  "name": "Hutton-le-Hole Village Hall",
+  "slug": "hutton-le-hole-village-hall",
+  "charityNumber": "308234",
+  "address": {
+    "street": "Westfield Lane",
+    "town": "Hutton-le-Hole",
+    "county": "North Yorkshire",
+    "countySlug": "north-yorkshire",
+    "postcode": "YO62 6UA",
+    "region": "Yorkshire and the Humber",
+    "regionSlug": "yorkshire-and-the-humber"
+  },
+  "coordinates": {
+    "lat": 54.28,
+    "lng": -0.938
+  },
+  "categories": [
+    "village-hall"
+  ],
+  "suitableFor": [
+    "parties",
+    "meetings",
+    "classes",
+    "fundraisers"
+  ],
+  "description": "Hutton-le-Hole Village Hall sits at the edge of a village regularly voted the prettiest in Yorkshire. Sheep graze freely on the village green, a stream runs alongside the road, and stone cottages cluster around the Ryedale Folk Museum — one of Yorkshire's best small museums.\n\nThe compact hall seats 50 and serves a village that punches well above its weight for community events. The hall is warm and well-maintained, with a fitted kitchen and basic but adequate facilities. Its size makes it ideal for intimate gatherings, children's parties, and small community meetings.\n\nHutton-le-Hole is in the heart of the North York Moors, surrounded by heather moorland and ancient woodland. The village is a popular starting point for walks to Lastingham (with its remarkable Norman crypt), Rosedale Abbey, and the Tabular Hills. Kirkbymoorside, the nearest town with shops and services, is 3 miles south.\n\nThe village has a pay-and-display car park that fills quickly in summer. York is 30 miles south via the A170 and A64.",
+  "shortDescription": "Compact village hall in picturesque Hutton-le-Hole, seating 50 in the heart of the North York Moors.",
+  "capacity": {
+    "seated": 50,
+    "standing": 70
+  },
+  "facilities": [
+    "kitchen",
+    "heating",
+    "toilets"
+  ],
+  "hireRates": {
+    "hourly": "£8-£12",
+    "halfDay": "£30-£42",
+    "fullDay": "£60-£85"
+  },
+  "contact": {
+    "email": "hire@huttonleholevh.org.uk"
+  },
+  "nearbyLandmarks": [
+    "Ryedale Folk Museum (adjacent)",
+    "North York Moors (in)",
+    "Lastingham (2 miles)"
+  ],
+  "transportLinks": "York 30 miles. Kirkbymoorside 3 miles.",
+  "parkingInfo": "Village pay-and-display car park.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

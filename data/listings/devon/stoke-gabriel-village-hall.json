@@ -1,0 +1,64 @@
+{
+  "id": "vh-004",
+  "name": "Stoke Gabriel Village Hall",
+  "slug": "stoke-gabriel-village-hall",
+  "charityNumber": "302891",
+  "address": {
+    "street": "Paignton Road",
+    "town": "Stoke Gabriel",
+    "county": "Devon",
+    "countySlug": "devon",
+    "postcode": "TQ9 6SL",
+    "region": "South West",
+    "regionSlug": "south-west"
+  },
+  "coordinates": {
+    "lat": 50.402,
+    "lng": -3.612
+  },
+  "categories": [
+    "village-hall"
+  ],
+  "suitableFor": [
+    "weddings",
+    "parties",
+    "meetings",
+    "classes",
+    "fundraisers"
+  ],
+  "description": "Stoke Gabriel Village Hall sits above the River Dart in one of South Devon's most enchanting villages. The winding lanes, medieval church, and riverside mill pond create a setting that attracts visitors from across the region, and the village hall serves as the social hub of this close-knit community.\n\nThe hall's main room comfortably seats 90, with a raised stage at one end that has hosted everything from pantomimes to folk concerts. Large windows flood the space with natural light, and the hall opens onto a small garden area — perfect for summer events when guests can spill outdoors.\n\nA fully equipped kitchen supports catering for events of all sizes, and recent improvements include new heating, updated electrical systems, and improved insulation. The hall has level access and accessible toilet facilities.\n\nStoke Gabriel is three miles from Totnes and five miles from Paignton, sitting within the South Devon Area of Outstanding Natural Beauty. The village is popular with walkers and kayakers exploring the Dart estuary. Greenway, Agatha Christie's former holiday home (National Trust), is accessible by ferry from the village. Parking is available in the village car park, though spaces are limited during peak summer months.",
+  "shortDescription": "Riverside village hall in Stoke Gabriel on the Dart estuary, seating 90 with stage and garden.",
+  "capacity": {
+    "seated": 90,
+    "standing": 130
+  },
+  "facilities": [
+    "kitchen",
+    "parking",
+    "wheelchair-access",
+    "heating",
+    "toilets",
+    "disabled-toilets",
+    "stage",
+    "garden"
+  ],
+  "hireRates": {
+    "hourly": "£12-£16",
+    "halfDay": "£48-£65",
+    "fullDay": "£95-£130"
+  },
+  "contact": {
+    "email": "bookings@stokegabrielvh.org.uk"
+  },
+  "nearbyLandmarks": [
+    "River Dart (adjacent)",
+    "Greenway (2 miles by ferry)",
+    "Totnes (3 miles)"
+  ],
+  "transportLinks": "3 miles from Totnes. Limited bus service.",
+  "parkingInfo": "Village car park with 20 spaces. Limited in summer.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

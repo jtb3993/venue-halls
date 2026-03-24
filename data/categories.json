@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Village Halls",
+    "slug": "village-hall",
+    "description": "Traditional village halls at the heart of rural communities. These versatile venues are ideal for weddings, parties, meetings, and local events, often featuring kitchens, parking, and flexible spaces."
+  },
+  {
+    "name": "Community Centres",
+    "slug": "community-centre",
+    "description": "Purpose-built community centres offering modern facilities for hire. Suitable for a wide range of events from fitness classes and workshops to large celebrations and corporate gatherings."
+  },
+  {
+    "name": "Church Halls",
+    "slug": "church-hall",
+    "description": "Church halls provide affordable venue hire within established parish communities. Many offer kitchens, meeting rooms, and main halls suitable for events, classes, and social gatherings."
+  },
+  {
+    "name": "Memorial Halls",
+    "slug": "memorial-hall",
+    "description": "Memorial halls were built to honour those who served in the World Wars and continue to serve their communities as versatile event spaces. Many have been modernised while retaining their historic character."
+  },
+  {
+    "name": "Parish Halls",
+    "slug": "parish-hall",
+    "description": "Parish halls serve as gathering places for local communities, offering hire for both regular bookings and one-off events. Typically well-maintained with kitchen facilities and accessible spaces."
+  },
+  {
+    "name": "Town Halls",
+    "slug": "town-hall",
+    "description": "Town halls offer impressive venues for larger events, weddings, and civic functions. Often featuring grand architecture, stages, and superior facilities compared to smaller village venues."
+  },
+  {
+    "name": "Scout Huts",
+    "slug": "scout-hut",
+    "description": "Scout huts and guide halls are available for community hire when not in use by youth groups. These affordable venues are well-suited for children's parties, small meetings, and local group activities."
+  },
+  {
+    "name": "Sports Pavilions",
+    "slug": "sports-pavilion",
+    "description": "Sports pavilions and clubhouses offer venue hire alongside playing fields and outdoor spaces. Ideal for sports events, team celebrations, summer parties, and activities that benefit from outdoor access."
+  },
+  {
+    "name": "Social Clubs",
+    "slug": "social-club",
+    "description": "Social clubs and working men's clubs offer function rooms for hire, often with bar facilities included. Popular for parties, celebrations, and community events with a relaxed atmosphere."
+  }
+]

@@ -1,0 +1,58 @@
+{
+  "id": "vh-042",
+  "name": "Tissington Village Hall",
+  "slug": "tissington-village-hall",
+  "charityNumber": "313456",
+  "address": {
+    "street": "Main Street",
+    "town": "Tissington",
+    "county": "Derbyshire",
+    "countySlug": "derbyshire",
+    "postcode": "DE6 1RA",
+    "region": "East Midlands",
+    "regionSlug": "east-midlands"
+  },
+  "coordinates": {
+    "lat": 53.0645,
+    "lng": -1.738
+  },
+  "categories": [
+    "village-hall"
+  ],
+  "suitableFor": [
+    "parties",
+    "meetings",
+    "classes",
+    "workshops"
+  ],
+  "description": "Tissington Village Hall is at the centre of a perfect estate village in the southern Peak District. The Fitzherbert family has owned Tissington since the reign of Henry VIII, and the village of limestone cottages, duck ponds, and well-kept gardens remains one of Derbyshire's most visited.\n\nThe hall seats 50 in a well-maintained stone building on Main Street. It plays a key role during Tissington's famous Well Dressings each Ascension week — one of Derbyshire's most distinctive traditions, where villagers create elaborate pictures from flower petals pressed into clay tablets.\n\nThe Tissington Trail, a traffic-free cycling and walking route along the former Ashbourne-to-Buxton railway, starts at the edge of the village and is one of the Peak District's most popular recreational routes. Dovedale, with its stepping stones and limestone pinnacles, is 3 miles west.\n\nAshbourne, the southern gateway to the Peak District, is 4 miles south. Derby is 18 miles southeast, and Uttoxeter station is 14 miles south. A free car park for Tissington Trail users is at the village edge.",
+  "shortDescription": "Estate village hall in Tissington, home of the famous Well Dressings, seating 50 in the Peak District.",
+  "capacity": {
+    "seated": 50,
+    "standing": 70
+  },
+  "facilities": [
+    "kitchen",
+    "heating",
+    "toilets"
+  ],
+  "hireRates": {
+    "hourly": "£8-£12",
+    "halfDay": "£30-£42",
+    "fullDay": "£60-£85"
+  },
+  "contact": {
+    "email": "hire@tissingtonvillagehall.org.uk"
+  },
+  "nearbyLandmarks": [
+    "Tissington Trail (adjacent)",
+    "Dovedale (3 miles)",
+    "Ashbourne (4 miles)"
+  ],
+  "transportLinks": "Ashbourne 4 miles. Derby 18 miles.",
+  "parkingInfo": "Free car park at village edge for trail users.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

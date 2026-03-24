@@ -1,0 +1,47 @@
+[
+  {
+    "name": "North East",
+    "slug": "north-east",
+    "counties": ["county-durham", "northumberland", "tyne-and-wear"]
+  },
+  {
+    "name": "North West",
+    "slug": "north-west",
+    "counties": ["cheshire", "cumbria", "greater-manchester", "lancashire", "merseyside"]
+  },
+  {
+    "name": "Yorkshire and the Humber",
+    "slug": "yorkshire-and-the-humber",
+    "counties": ["east-riding-of-yorkshire", "north-yorkshire", "south-yorkshire", "west-yorkshire"]
+  },
+  {
+    "name": "East Midlands",
+    "slug": "east-midlands",
+    "counties": ["derbyshire", "leicestershire", "lincolnshire", "northamptonshire", "nottinghamshire", "rutland"]
+  },
+  {
+    "name": "West Midlands",
+    "slug": "west-midlands",
+    "counties": ["herefordshire", "shropshire", "staffordshire", "warwickshire", "west-midlands", "worcestershire"]
+  },
+  {
+    "name": "East of England",
+    "slug": "east-of-england",
+    "counties": ["bedfordshire", "cambridgeshire", "essex", "hertfordshire", "norfolk", "suffolk"]
+  },
+  {
+    "name": "South East",
+    "slug": "south-east",
+    "counties": ["berkshire", "buckinghamshire", "east-sussex", "hampshire", "isle-of-wight", "kent", "oxfordshire", "surrey", "west-sussex"]
+  },
+  {
+    "name": "South West",
+    "slug": "south-west",
+    "counties": ["cornwall", "devon", "dorset", "gloucestershire", "somerset", "wiltshire"]
+  },
+  {
+    "name": "London",
+    "slug": "london",
+    "counties": ["london"]
+  }
+]

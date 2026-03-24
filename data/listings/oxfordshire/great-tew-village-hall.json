@@ -1,0 +1,68 @@
+{
+  "id": "vh-011",
+  "name": "Great Tew Village Hall",
+  "slug": "great-tew-village-hall",
+  "charityNumber": "305234",
+  "address": {
+    "street": "The Lane",
+    "town": "Great Tew",
+    "county": "Oxfordshire",
+    "countySlug": "oxfordshire",
+    "postcode": "OX7 4DB",
+    "region": "South East",
+    "regionSlug": "south-east"
+  },
+  "coordinates": {
+    "lat": 51.9497,
+    "lng": -1.4433
+  },
+  "categories": [
+    "village-hall"
+  ],
+  "suitableFor": [
+    "weddings",
+    "parties",
+    "meetings",
+    "classes",
+    "workshops"
+  ],
+  "description": "Great Tew Village Hall occupies a privileged position in what is frequently named the most beautiful village in Oxfordshire. The golden ironstone cottages, thatched roofs, and estate parkland of Great Tew form an idyllic Cotswolds scene, and the village hall sits perfectly within this setting.\n\nThe hall was rebuilt in 2018 to a design sympathetic to the village's architecture, using local stone and traditional slate roofing. Inside, however, it is thoroughly modern: underfloor heating, acoustic panels, a professional-standard kitchen, and AV equipment throughout. The main space seats 80 and opens through bi-fold doors onto a patio overlooking the village green.\n\nGreat Tew is four miles east of Chipping Norton on the edge of the Cotswolds AONB. Soho Farmhouse, the members' club, is based on the estate, and the annual Wilderness Festival draws thousands to the park. The Falkland Arms, a classic thatched pub, sits just along the lane and is a natural partner for event refreshments.\n\nOxford is 20 miles south, and Banbury railway station — with services to London Marylebone in under an hour — is 10 miles north. Parking is available in the village for approximately 15 cars.",
+  "shortDescription": "Modern stone-built hall in idyllic Great Tew, seating 80 with patio, professional kitchen, and Cotswolds setting.",
+  "capacity": {
+    "seated": 80,
+    "standing": 120
+  },
+  "facilities": [
+    "commercial-kitchen",
+    "parking",
+    "wheelchair-access",
+    "heating",
+    "toilets",
+    "disabled-toilets",
+    "wifi",
+    "projector",
+    "sound-system",
+    "garden"
+  ],
+  "hireRates": {
+    "hourly": "£20-£28",
+    "halfDay": "£75-£110",
+    "fullDay": "£150-£220",
+    "notes": "Premium rates apply for weekend weddings."
+  },
+  "contact": {
+    "email": "hire@greattewvillagehall.org.uk",
+    "website": "https://www.greattewvillagehall.org.uk"
+  },
+  "nearbyLandmarks": [
+    "Cotswolds AONB (adjacent)",
+    "Chipping Norton (4 miles)",
+    "Soho Farmhouse (1 mile)"
+  ],
+  "transportLinks": "20 miles from Oxford. Banbury station 10 miles (trains to London Marylebone).",
+  "parkingInfo": "Village parking for approximately 15 cars.",
+  "isFeatured": true,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

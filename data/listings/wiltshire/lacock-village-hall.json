@@ -1,0 +1,61 @@
+{
+  "id": "vh-045",
+  "name": "Lacock Village Hall",
+  "slug": "lacock-village-hall",
+  "charityNumber": "314456",
+  "address": {
+    "street": "East Street",
+    "town": "Lacock",
+    "county": "Wiltshire",
+    "countySlug": "wiltshire",
+    "postcode": "SN15 2LG",
+    "region": "South West",
+    "regionSlug": "south-west"
+  },
+  "coordinates": {
+    "lat": 51.4148,
+    "lng": -2.1174
+  },
+  "categories": [
+    "village-hall"
+  ],
+  "suitableFor": [
+    "parties",
+    "meetings",
+    "classes",
+    "exhibitions",
+    "workshops"
+  ],
+  "description": "Lacock Village Hall serves a complete medieval village owned by the National Trust — a remarkably preserved collection of half-timbered and stone buildings that has appeared in Harry Potter, Downton Abbey, Pride and Prejudice, and Cranford. The hall on East Street sits within this living film set.\n\nThe hall seats 60 and provides a straightforward community space. A kitchen and accessible facilities support regular bookings and private hire. The hall benefits from the village's car-free tranquility (the Trust restricts traffic through the historic core) while remaining accessible via the main car park.\n\nLacock Abbey, where William Henry Fox Talbot pioneered photography in the 1830s, anchors the village. The Fox Talbot Museum tells this story. The village also has a medieval tithe barn, pottery, and several tea rooms and pubs.\n\nChippenham is 3 miles north (railway station with London Paddington services). Bath is 12 miles west, and the M4 (junction 17) is 5 miles north. The National Trust car park serves both the village and the hall.",
+  "shortDescription": "Village hall in National Trust's medieval Lacock, seating 60 — a famous film location in Wiltshire.",
+  "capacity": {
+    "seated": 60,
+    "standing": 85
+  },
+  "facilities": [
+    "kitchen",
+    "wheelchair-access",
+    "heating",
+    "toilets",
+    "disabled-toilets"
+  ],
+  "hireRates": {
+    "hourly": "£12-£16",
+    "halfDay": "£45-£60",
+    "fullDay": "£90-£120"
+  },
+  "contact": {
+    "email": "hire@lacockvillagehall.org.uk"
+  },
+  "nearbyLandmarks": [
+    "Lacock Abbey (0.2 miles)",
+    "Fox Talbot Museum (0.2 miles)",
+    "Chippenham (3 miles)"
+  ],
+  "transportLinks": "Chippenham station 3 miles (trains to London). M4 junction 17 5 miles.",
+  "parkingInfo": "National Trust car park, 3-minute walk.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

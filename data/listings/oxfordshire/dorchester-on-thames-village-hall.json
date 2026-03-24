@@ -1,0 +1,64 @@
+{
+  "id": "vh-014",
+  "name": "Dorchester-on-Thames Village Hall",
+  "slug": "dorchester-on-thames-village-hall",
+  "charityNumber": "305890",
+  "address": {
+    "street": "Queen Street",
+    "town": "Dorchester-on-Thames",
+    "county": "Oxfordshire",
+    "countySlug": "oxfordshire",
+    "postcode": "OX10 7HR",
+    "region": "South East",
+    "regionSlug": "south-east"
+  },
+  "coordinates": {
+    "lat": 51.6427,
+    "lng": -1.1636
+  },
+  "categories": [
+    "village-hall"
+  ],
+  "suitableFor": [
+    "weddings",
+    "parties",
+    "meetings",
+    "exhibitions",
+    "classes"
+  ],
+  "description": "Dorchester-on-Thames Village Hall sits in one of England's most historically significant villages, where the Romans built a town and where Christianity first took root in the Thames Valley. The magnificent Abbey Church, dating from the 12th century, dominates the village, and the hall on Queen Street provides a venue befitting this remarkable setting.\n\nThe main hall seats 85 beneath a vaulted ceiling with exposed beams, blending traditional character with modern amenities. The space is popular for wedding receptions — the Abbey Church is licensed for ceremonies, and couples frequently book both for a seamless celebration. Art exhibitions also work well, with hanging rails fitted along the main walls.\n\nA separate kitchen and bar servery area streamlines catering, and the hall has full wheelchair access and disabled facilities. The small courtyard garden provides outdoor overflow space in fine weather.\n\nDorchester sits at the confluence of the Thames and Thame rivers, 8 miles south of Oxford. The village is on the Thames Path and surrounded by walking routes. Wallingford is 2 miles south, and Didcot Parkway station — with fast trains to London Paddington — is 5 miles away.",
+  "shortDescription": "Characterful beamed hall in historic Dorchester-on-Thames, seating 85 near the medieval Abbey Church.",
+  "capacity": {
+    "seated": 85,
+    "standing": 120
+  },
+  "facilities": [
+    "kitchen",
+    "parking",
+    "wheelchair-access",
+    "heating",
+    "toilets",
+    "disabled-toilets",
+    "bar",
+    "garden"
+  ],
+  "hireRates": {
+    "hourly": "£16-£22",
+    "halfDay": "£60-£85",
+    "fullDay": "£120-£170"
+  },
+  "contact": {
+    "email": "hire@dorchestervh.org.uk"
+  },
+  "nearbyLandmarks": [
+    "Dorchester Abbey (adjacent)",
+    "Thames Path (0.2 miles)",
+    "Didcot Parkway station (5 miles)"
+  ],
+  "transportLinks": "8 miles from Oxford. Didcot Parkway 5 miles (trains to London).",
+  "parkingInfo": "Car park adjacent to hall with 20 spaces.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

@@ -1,0 +1,63 @@
+{
+  "id": "vh-018",
+  "name": "Wye Village Hall",
+  "slug": "wye-village-hall",
+  "charityNumber": "306678",
+  "address": {
+    "street": "Bridge Street",
+    "town": "Wye",
+    "county": "Kent",
+    "countySlug": "kent",
+    "postcode": "TN25 5EA",
+    "region": "South East",
+    "regionSlug": "south-east"
+  },
+  "coordinates": {
+    "lat": 51.1845,
+    "lng": 0.9398
+  },
+  "categories": [
+    "village-hall"
+  ],
+  "suitableFor": [
+    "parties",
+    "meetings",
+    "classes",
+    "fitness",
+    "children-parties"
+  ],
+  "description": "Wye Village Hall is a practical, modern venue in this university village at the foot of the Kent Downs. Wye, historically home to an agricultural college now part of Imperial College London, retains an academic character with good restaurants and shops that belie its modest size.\n\nThe main hall seats 80 and is well-lit with large windows and modern fittings. A separate lounge area seats 25 for smaller gatherings. The kitchen is well-equipped and the hall benefits from reliable heating and ventilation. Regular users include yoga groups, badminton players, and a thriving local dramatic society.\n\nThe Crown at Wye, Wye's hilltop chalk crown carved into the downs above the village, is a local landmark and a popular walk. The village sits between Ashford and Canterbury on the A28, with excellent rail connections: Wye station offers direct services to London St Pancras in just over an hour via the high-speed line through Ashford International.\n\nParking is available in the village's free car park on Bridge Street, adjacent to the hall.",
+  "shortDescription": "Modern village hall in Wye at the foot of the Kent Downs, seating 80 with lounge and good rail links.",
+  "capacity": {
+    "seated": 80,
+    "standing": 115
+  },
+  "facilities": [
+    "kitchen",
+    "parking",
+    "wheelchair-access",
+    "heating",
+    "toilets",
+    "disabled-toilets",
+    "wifi"
+  ],
+  "hireRates": {
+    "hourly": "£12-£16",
+    "halfDay": "£45-£60",
+    "fullDay": "£90-£120"
+  },
+  "contact": {
+    "email": "hire@wyevillagehall.org.uk"
+  },
+  "nearbyLandmarks": [
+    "Wye Crown (1 mile walk)",
+    "Kent Downs AONB (adjacent)",
+    "Canterbury (10 miles)"
+  ],
+  "transportLinks": "Wye station — 1 hour to London St Pancras via high-speed.",
+  "parkingInfo": "Free car park on Bridge Street adjacent to hall.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

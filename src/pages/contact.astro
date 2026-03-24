@@ -1,0 +1,40 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { canonicalUrl } from "../utils/seo";
+---
+
+<BaseLayout
+  title="Contact VenueHalls — Get in Touch"
+  description="Contact VenueHalls to update your venue listing, report an error, or enquire about featured listings."
+  canonical={canonicalUrl("/contact/")}
+>
+  <div class="max-w-3xl mx-auto px-4 py-12">
+    <h1 class="text-3xl font-bold text-gray-900 mb-6">Contact Us</h1>
+
+    <div class="prose prose-gray max-w-none">
+      <p>
+        We'd love to hear from you. Whether you want to update a venue listing, report an error, or learn about featured placement, please get in touch.
+      </p>
+
+      <h2>Venue Managers</h2>
+      <p>
+        If you manage a village hall or community venue listed on VenueHalls, you can:
+      </p>
+      <ul>
+        <li>Claim your listing and update venue details</li>
+        <li>Add photos, facilities, and hire rates</li>
+        <li>Enquire about featured listing placement</li>
+      </ul>
+
+      <h2>Report an Error</h2>
+      <p>
+        If you spot incorrect information on any listing, please let us know and we'll update it promptly. Our data is sourced from public records and may occasionally be outdated.
+      </p>
+
+      <h2>Get in Touch</h2>
+      <p>
+        Email us at: <a href="mailto:hello@venuehalls.co.uk" class="text-primary-700">hello@venuehalls.co.uk</a>
+      </p>
+    </div>
+  </div>
+</BaseLayout>

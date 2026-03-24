@@ -1,0 +1,67 @@
+{
+  "id": "vh-006",
+  "name": "Burnham Market Village Hall",
+  "slug": "burnham-market-village-hall",
+  "charityNumber": "304201",
+  "address": {
+    "street": "North Street",
+    "town": "Burnham Market",
+    "county": "Norfolk",
+    "countySlug": "norfolk",
+    "postcode": "PE31 8HG",
+    "region": "East of England",
+    "regionSlug": "east-of-england"
+  },
+  "coordinates": {
+    "lat": 52.9476,
+    "lng": 0.7321
+  },
+  "categories": [
+    "village-hall"
+  ],
+  "suitableFor": [
+    "weddings",
+    "parties",
+    "meetings",
+    "exhibitions",
+    "classes",
+    "fundraisers"
+  ],
+  "description": "Burnham Market Village Hall is at the centre of what many consider Norfolk's most elegant village. Known locally as 'Chelsea-on-Sea' for its upmarket boutiques and galleries, Burnham Market sits on the stunning North Norfolk coast between Wells-next-the-Sea and Holkham.\n\nThe spacious main hall seats 100 guests comfortably and benefits from a complete refurbishment completed in 2022. New LED lighting, underfloor heating, and a state-of-the-art sound system have transformed the venue into one of North Norfolk's most desirable hire spaces. The fully fitted kitchen features stainless steel counters and a commercial dishwasher.\n\nThe hall's location makes it exceptional for wedding receptions — Holkham Beach, regularly voted England's finest, is just three miles away for photographs, and the Hoste Arms on the village green provides overflow accommodation for guests. Burnham Market's delicatessens and wine merchants simplify catering arrangements.\n\nThe venue is wheelchair accessible throughout, with ample parking for 40 vehicles in the dedicated car park. From London, Burnham Market is approximately three hours via the A10 and A148. King's Lynn railway station, with direct services from London King's Cross, is 25 miles south.",
+  "shortDescription": "Refurbished village hall in prestigious Burnham Market, seating 100 near the North Norfolk coast.",
+  "capacity": {
+    "seated": 100,
+    "standing": 150
+  },
+  "facilities": [
+    "kitchen",
+    "parking",
+    "wheelchair-access",
+    "heating",
+    "toilets",
+    "disabled-toilets",
+    "sound-system",
+    "wifi"
+  ],
+  "hireRates": {
+    "hourly": "£18-£25",
+    "halfDay": "£70-£100",
+    "fullDay": "£140-£200",
+    "notes": "Weekend wedding packages available on request."
+  },
+  "contact": {
+    "email": "bookings@burnhammarkethall.org.uk",
+    "website": "https://www.burnhammarkethall.org.uk"
+  },
+  "nearbyLandmarks": [
+    "Holkham Beach (3 miles)",
+    "Wells-next-the-Sea (5 miles)",
+    "Holkham Hall (3 miles)"
+  ],
+  "transportLinks": "King's Lynn station 25 miles. Coasthopper bus stops in village.",
+  "parkingInfo": "Dedicated car park with 40 spaces.",
+  "isFeatured": true,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

@@ -1,0 +1,65 @@
+{
+  "id": "vh-039",
+  "name": "Chiddingfold Village Hall",
+  "slug": "chiddingfold-village-hall",
+  "charityNumber": "312456",
+  "address": {
+    "street": "Coxcombe Lane",
+    "town": "Chiddingfold",
+    "county": "Surrey",
+    "countySlug": "surrey",
+    "postcode": "GU8 4QA",
+    "region": "South East",
+    "regionSlug": "south-east"
+  },
+  "coordinates": {
+    "lat": 51.1165,
+    "lng": -0.629
+  },
+  "categories": [
+    "village-hall"
+  ],
+  "suitableFor": [
+    "weddings",
+    "parties",
+    "meetings",
+    "classes",
+    "fitness",
+    "concerts"
+  ],
+  "description": "Chiddingfold Village Hall overlooks the large village green and duck pond of this ancient Surrey village, which lays claim to being the oldest in the county. The Crown Inn on the green dates from 1285, and the village's glass-making heritage stretches back to the 13th century.\n\nThe hall seats 95 in a spacious room with a stage and good acoustics. It serves as the main venue for the village's renowned bonfire night celebrations and annual fete. A fully equipped kitchen and bar servery support larger events. The hall was refurbished in 2019 with new heating, lighting, and acoustic panels.\n\nChiddingfold sits on the A283 between Godalming and Petworth, in rolling Surrey countryside at the edge of the South Downs. The nearest station is Witley (2 miles) on the Portsmouth Direct line, offering services to London Waterloo in under an hour. Haslemere (4 miles) also has direct London trains.\n\nA car park with 30 spaces adjoins the hall, and the hall is fully accessible.",
+  "shortDescription": "Spacious village hall on Chiddingfold's ancient green, seating 95 with stage and bar facilities.",
+  "capacity": {
+    "seated": 95,
+    "standing": 140
+  },
+  "facilities": [
+    "kitchen",
+    "parking",
+    "wheelchair-access",
+    "heating",
+    "toilets",
+    "disabled-toilets",
+    "stage",
+    "bar"
+  ],
+  "hireRates": {
+    "hourly": "£14-£18",
+    "halfDay": "£50-£70",
+    "fullDay": "£100-£140"
+  },
+  "contact": {
+    "email": "bookings@chiddingfoldvh.org.uk"
+  },
+  "nearbyLandmarks": [
+    "Chiddingfold Village Green (adjacent)",
+    "Winkworth Arboretum (5 miles)",
+    "Godalming (5 miles)"
+  ],
+  "transportLinks": "Witley station 2 miles. London Waterloo under 1 hour.",
+  "parkingInfo": "Car park with 30 spaces adjoining the hall.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

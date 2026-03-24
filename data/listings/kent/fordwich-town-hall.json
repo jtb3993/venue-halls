@@ -1,0 +1,58 @@
+{
+  "id": "vh-016",
+  "name": "Fordwich Town Hall",
+  "slug": "fordwich-town-hall",
+  "charityNumber": "306234",
+  "address": {
+    "street": "King Street",
+    "town": "Fordwich",
+    "county": "Kent",
+    "countySlug": "kent",
+    "postcode": "CT2 0DB",
+    "region": "South East",
+    "regionSlug": "south-east"
+  },
+  "coordinates": {
+    "lat": 51.2996,
+    "lng": 1.118
+  },
+  "categories": [
+    "town-hall"
+  ],
+  "suitableFor": [
+    "meetings",
+    "parties",
+    "workshops",
+    "exhibitions"
+  ],
+  "description": "Fordwich Town Hall claims the distinction of being England's smallest town hall, serving what was once England's smallest town. This Grade I listed Tudor building on the banks of the Great Stour has served the community since the 16th century and retains its courtroom, complete with the original wooden ducking stool.\n\nThe upper hall seats 35 in a uniquely historic setting with exposed timber framing and period features throughout. While intimate in scale, the town hall offers an extraordinary atmosphere for small celebrations, private dining events, readings, and meetings. The ground floor provides additional space.\n\nFordwich was the port of Canterbury in medieval times, receiving wine and building materials destined for the cathedral. Today it is a tranquil riverside village just two miles from Canterbury, with the Fordwich Arms (a Michelin-starred pub) directly opposite the town hall.\n\nCanterbury East and Canterbury West stations are both within a 10-minute drive, with high-speed services to London. Parking is available on King Street and in the village.",
+  "shortDescription": "England's smallest town hall — a Grade I listed Tudor building in riverside Fordwich near Canterbury, seating 35.",
+  "capacity": {
+    "seated": 35,
+    "standing": 50
+  },
+  "facilities": [
+    "heating",
+    "toilets"
+  ],
+  "hireRates": {
+    "hourly": "£20-£30",
+    "halfDay": "£80-£110",
+    "fullDay": "£160-£220",
+    "notes": "Premium venue hire reflects listed building status. No catering facilities on site."
+  },
+  "contact": {
+    "email": "hire@fordwichtownhall.org.uk"
+  },
+  "nearbyLandmarks": [
+    "Canterbury Cathedral (2 miles)",
+    "Fordwich Arms (adjacent)",
+    "Great Stour river (adjacent)"
+  ],
+  "transportLinks": "2 miles from Canterbury. Canterbury stations 10-minute drive.",
+  "parkingInfo": "On-street parking on King Street.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

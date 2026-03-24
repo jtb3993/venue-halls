@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://venuehalls.co.uk/sitemap-index.xml

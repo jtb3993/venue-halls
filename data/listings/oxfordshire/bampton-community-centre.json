@@ -1,0 +1,63 @@
+{
+  "id": "vh-012",
+  "name": "Bampton Community Centre",
+  "slug": "bampton-community-centre",
+  "charityNumber": "305456",
+  "address": {
+    "street": "Bushey Row",
+    "town": "Bampton",
+    "county": "Oxfordshire",
+    "countySlug": "oxfordshire",
+    "postcode": "OX18 2LW",
+    "region": "South East",
+    "regionSlug": "south-east"
+  },
+  "coordinates": {
+    "lat": 51.7286,
+    "lng": -1.55
+  },
+  "categories": [
+    "community-centre"
+  ],
+  "suitableFor": [
+    "parties",
+    "meetings",
+    "classes",
+    "fitness",
+    "children-parties",
+    "workshops"
+  ],
+  "description": "Bampton Community Centre serves a town famous as the filming location for Downton Abbey — the church, library, and surrounding streets have appeared in countless scenes, bringing visitors from around the world. The community centre sits on Bushey Row, a short walk from the town centre.\n\nThe centre offers a versatile main hall seating 70 alongside a smaller meeting room for 20. The main hall has a sprung wooden floor, making it particularly popular with dance groups and fitness classes. Both rooms are available for private hire, and the well-equipped kitchen supports catering for events.\n\nBampton's annual Morris dancing tradition, one of the oldest in England, centres on the town each spring bank holiday, and the community centre plays a key role in hosting related events. The town also has a weekly Thursday market.\n\nSituated in the Oxfordshire countryside between Witney and Faringdon, Bampton is well-placed for exploring the Cotswolds. The Thames Path passes through nearby Tadpole Bridge, and Bampton Castle's earthworks are visible from the town. Oxford is 18 miles east, and Carterton (with RAF Brize Norton) is 3 miles north. The centre has its own car park with 25 spaces.",
+  "shortDescription": "Community centre in Bampton, famous for Downton Abbey filming, with sprung floor hall seating 70.",
+  "capacity": {
+    "seated": 70,
+    "standing": 100
+  },
+  "facilities": [
+    "kitchen",
+    "parking",
+    "wheelchair-access",
+    "heating",
+    "toilets",
+    "disabled-toilets"
+  ],
+  "hireRates": {
+    "hourly": "£12-£16",
+    "halfDay": "£45-£65",
+    "fullDay": "£90-£130"
+  },
+  "contact": {
+    "email": "info@bamptoncc.org.uk"
+  },
+  "nearbyLandmarks": [
+    "Downton Abbey filming locations (in town)",
+    "Cotswolds AONB (5 miles)",
+    "Oxford (18 miles)"
+  ],
+  "transportLinks": "18 miles from Oxford. Bus service to Witney and Oxford.",
+  "parkingInfo": "Dedicated car park with 25 spaces.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

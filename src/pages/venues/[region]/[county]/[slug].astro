@@ -1,0 +1,159 @@
+---
+import BaseLayout from "../../../../layouts/BaseLayout.astro";
+import BreadcrumbNav from "../../../../components/BreadcrumbNav.astro";
+import FacilitiesBadges from "../../../../components/FacilitiesBadges.astro";
+import JsonLd from "../../../../components/JsonLd.astro";
+import HireRatesTable from "../../../../components/HireRatesTable.astro";
+import NearbyVenues from "../../../../components/NearbyVenues.astro";
+import { getAllVenues, getNearbyVenues } from "../../../../utils/venues";
+import { venueTitle, venueDescription, canonicalUrl } from "../../../../utils/seo";
+import { CATEGORY_LABELS, EVENT_LABELS } from "../../../../utils/types";
+
+export async function getStaticPaths() {
+  const venues = getAllVenues();
+  return venues.map((venue) => ({
+    params: {
+      region: venue.address.regionSlug,
+      county: venue.address.countySlug,
+      slug: venue.slug,
+    },
+    props: { venue },
+  }));
+}
+
+const { venue } = Astro.props;
+const nearby = getNearbyVenues(venue, 4);
+const canonical = canonicalUrl(`/venues/${venue.address.regionSlug}/${venue.address.countySlug}/${venue.slug}/`);
+---
+
+<BaseLayout
+  title={venueTitle(venue)}
+  description={venueDescription(venue)}
+  canonical={canonical}
+  noindex={!venue.isEnriched}
+>
+  <JsonLd venue={venue} />
+
+  <div class="max-w-6xl mx-auto px-4 py-8">
+    <BreadcrumbNav crumbs={[
+      { label: "Venues", href: "/venues/" },
+      { label: venue.address.region, href: `/venues/${venue.address.regionSlug}/` },
+      { label: venue.address.county, href: `/venues/${venue.address.regionSlug}/${venue.address.countySlug}/` },
+      { label: venue.name },
+    ]} />
+
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-10">
+      <!-- Main content -->
+      <div class="lg:col-span-2">
+        <h1 class="text-3xl font-bold text-gray-900 mb-2">{venue.name}</h1>
+        <p class="text-gray-500 mb-6">{venue.address.town}, {venue.address.county}, {venue.address.postcode}</p>
+
+        <div class="flex flex-wrap gap-2 mb-6">
+          {venue.categories.map((cat) => (
+            <a href={`/categories/${cat}/`} class="text-xs bg-primary-50 text-primary-800 rounded-full px-3 py-1 hover:bg-primary-100">
+              {CATEGORY_LABELS[cat] || cat}
+            </a>
+          ))}
+        </div>
+
+        <!-- Description -->
+        <div class="prose prose-gray max-w-none mb-8">
+          {venue.description.split("\n\n").map((para) => (
+            <p>{para}</p>
+          ))}
+        </div>
+
+        <!-- Suitable for -->
+        {venue.suitableFor.length > 0 && (
+          <div class="mb-8">
+            <h2 class="text-lg font-bold text-gray-900 mb-3">Suitable For</h2>
+            <div class="flex flex-wrap gap-2">
+              {venue.suitableFor.map((e) => (
+                <span class="text-sm bg-gray-100 text-gray-700 rounded px-3 py-1">
+                  {EVENT_LABELS[e] || e}
+                </span>
+              ))}
+            </div>
+          </div>
+        )}
+
+        <!-- Facilities -->
+        {venue.facilities.length > 0 && (
+          <div class="mb-8">
+            <h2 class="text-lg font-bold text-gray-900 mb-3">Facilities</h2>
+            <FacilitiesBadges facilities={venue.facilities} />
+          </div>
+        )}
+
+        <!-- Nearby landmarks -->
+        {venue.nearbyLandmarks && venue.nearbyLandmarks.length > 0 && (
+          <div class="mb-8">
+            <h2 class="text-lg font-bold text-gray-900 mb-3">Nearby</h2>
+            <ul class="text-sm text-gray-600 space-y-1">
+              {venue.nearbyLandmarks.map((l) => (
+                <li>{l}</li>
+              ))}
+            </ul>
+          </div>
+        )}
+
+        <!-- Transport & Parking -->
+        {(venue.transportLinks || venue.parkingInfo) && (
+          <div class="mb-8">
+            <h2 class="text-lg font-bold text-gray-900 mb-3">Getting There</h2>
+            {venue.transportLinks && <p class="text-sm text-gray-600 mb-2">{venue.transportLinks}</p>}
+            {venue.parkingInfo && <p class="text-sm text-gray-600">{venue.parkingInfo}</p>}
+          </div>
+        )}
+      </div>
+
+      <!-- Sidebar -->
+      <div class="space-y-6">
+        <!-- Capacity -->
+        {venue.capacity && (
+          <div class="bg-gray-50 rounded-lg p-5">
+            <h3 class="font-bold text-gray-900 mb-3">Capacity</h3>
+            {venue.capacity.seated && (
+              <p class="text-sm text-gray-600">Seated: <span class="font-medium text-gray-900">{venue.capacity.seated}</span></p>
+            )}
+            {venue.capacity.standing && (
+              <p class="text-sm text-gray-600">Standing: <span class="font-medium text-gray-900">{venue.capacity.standing}</span></p>
+            )}
+          </div>
+        )}
+
+        <!-- Hire Rates -->
+        {venue.hireRates && (
+          <div class="bg-gray-50 rounded-lg p-5">
+            <h3 class="font-bold text-gray-900 mb-3">Hire Rates</h3>
+            <HireRatesTable rates={venue.hireRates} />
+          </div>
+        )}
+
+        <!-- Contact -->
+        {venue.contact && (
+          <div class="bg-gray-50 rounded-lg p-5">
+            <h3 class="font-bold text-gray-900 mb-3">Contact</h3>
+            <div class="text-sm space-y-2">
+              {venue.contact.phone && <p><a href={`tel:${venue.contact.phone}`} class="text-primary-700 hover:underline">{venue.contact.phone}</a></p>}
+              {venue.contact.email && <p><a href={`mailto:${venue.contact.email}`} class="text-primary-700 hover:underline">{venue.contact.email}</a></p>}
+              {venue.contact.website && <p><a href={venue.contact.website} target="_blank" rel="noopener noreferrer" class="text-primary-700 hover:underline">Visit Website</a></p>}
+            </div>
+          </div>
+        )}
+
+        <!-- Nearby venues -->
+        <div class="bg-gray-50 rounded-lg p-5">
+          <NearbyVenues venues={nearby} />
+        </div>
+
+        <!-- More in county -->
+        <div class="text-center">
+          <a href={`/venues/${venue.address.regionSlug}/${venue.address.countySlug}/`} class="text-sm text-primary-700 hover:underline">
+            More venues in {venue.address.county} &rarr;
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</BaseLayout>

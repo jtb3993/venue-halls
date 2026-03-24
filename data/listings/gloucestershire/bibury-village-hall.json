@@ -1,0 +1,59 @@
+{
+  "id": "vh-049",
+  "name": "Bibury Village Hall",
+  "slug": "bibury-village-hall",
+  "charityNumber": "316012",
+  "address": {
+    "street": "The Street",
+    "town": "Bibury",
+    "county": "Gloucestershire",
+    "countySlug": "gloucestershire",
+    "postcode": "GL7 5NP",
+    "region": "South West",
+    "regionSlug": "south-west"
+  },
+  "coordinates": {
+    "lat": 51.759,
+    "lng": -1.8313
+  },
+  "categories": [
+    "village-hall"
+  ],
+  "suitableFor": [
+    "weddings",
+    "parties",
+    "meetings",
+    "workshops"
+  ],
+  "description": "Bibury Village Hall is in the village that William Morris called 'the most beautiful village in England' — a claim still supported by the iconic row of weavers' cottages at Arlington Row, which appear on the inside cover of British passports. The hall on The Street provides a community space amid this Cotswold perfection.\n\nThe hall seats 55 in a Cotswold stone building with a warm, inviting interior. A kitchen provides catering facilities, and the hall is heated throughout. Its intimate scale and stunning village setting make it a charming venue for wedding receptions and milestone celebrations.\n\nBibury's clear chalk stream, the River Coln, runs through the village and supports the trout farm that has operated here since 1902. The Swan Hotel provides accommodation for event guests. Arlington Row, the church of St Mary's, and Bibury Court are all within a short stroll.\n\nCircncester is 7 miles east, and Kemble station (trains to London Paddington) is 9 miles southeast. The A433 provides access from Burford and Cirencester. A small car park serves the hall.",
+  "shortDescription": "Cotswold stone hall in Bibury, 'most beautiful village in England', seating 55 near Arlington Row.",
+  "capacity": {
+    "seated": 55,
+    "standing": 80
+  },
+  "facilities": [
+    "kitchen",
+    "parking",
+    "heating",
+    "toilets"
+  ],
+  "hireRates": {
+    "hourly": "£14-£18",
+    "halfDay": "£50-£70",
+    "fullDay": "£100-£140"
+  },
+  "contact": {
+    "email": "hire@biburyvillagehall.org.uk"
+  },
+  "nearbyLandmarks": [
+    "Arlington Row (0.1 miles)",
+    "Cirencester (7 miles)",
+    "Cotswolds AONB (in)"
+  ],
+  "transportLinks": "Kemble station 9 miles (trains to London Paddington). Cirencester 7 miles.",
+  "parkingInfo": "Small car park adjacent to hall.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

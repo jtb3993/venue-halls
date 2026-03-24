@@ -1,0 +1,60 @@
+{
+  "id": "vh-020",
+  "name": "Dunster Tithe Barn",
+  "slug": "dunster-tithe-barn",
+  "charityNumber": "307234",
+  "address": {
+    "street": "Church Street",
+    "town": "Dunster",
+    "county": "Somerset",
+    "countySlug": "somerset",
+    "postcode": "TA24 6RY",
+    "region": "South West",
+    "regionSlug": "south-west"
+  },
+  "coordinates": {
+    "lat": 51.183,
+    "lng": -3.44
+  },
+  "categories": [
+    "village-hall"
+  ],
+  "suitableFor": [
+    "weddings",
+    "parties",
+    "meetings",
+    "exhibitions",
+    "concerts"
+  ],
+  "description": "Dunster Tithe Barn is an extraordinary medieval venue in one of Exmoor's most picturesque villages. Dating from around 1500, this Grade II* listed barn with its massive oak roof trusses offers a hire experience unlike any modern village hall. Dunster Castle towers above the village, the octagonal Yarn Market stands in the high street, and the ancient packhorse bridge crosses the River Avill.\n\nThe barn accommodates 70 seated beneath its magnificent timber roof, creating a breathtaking setting for weddings and special celebrations. The stone walls and flagstone floor add character, though modern heating ensures comfort. A small preparation kitchen is available, and most hirers use external caterers for larger events.\n\nDunster sits on the edge of Exmoor National Park, with spectacular coastal walking along the South West Coast Path at nearby Minehead. The West Somerset Railway, England's longest heritage line, terminates at Dunster station. The village's shops include an award-winning deli and several galleries.\n\nMinehead is 2 miles east, Taunton 25 miles south. Parking is available in the village pay-and-display car park. The barn is at ground level but the historic floor surface may present challenges for wheelchair users.",
+  "shortDescription": "Medieval tithe barn in Dunster on Exmoor, seating 70 beneath a magnificent 500-year-old timber roof.",
+  "capacity": {
+    "seated": 70,
+    "standing": 100
+  },
+  "facilities": [
+    "kitchen",
+    "heating",
+    "toilets"
+  ],
+  "hireRates": {
+    "hourly": "£20-£28",
+    "halfDay": "£80-£110",
+    "fullDay": "£160-£220",
+    "notes": "Weekend wedding hire from £400. Listed building restrictions apply."
+  },
+  "contact": {
+    "email": "hire@dunstertithebarn.org.uk"
+  },
+  "nearbyLandmarks": [
+    "Dunster Castle (0.2 miles)",
+    "Exmoor National Park (adjacent)",
+    "West Somerset Railway (0.5 miles)"
+  ],
+  "transportLinks": "Minehead 2 miles. Taunton station 25 miles.",
+  "parkingInfo": "Village pay-and-display car park, 3-minute walk.",
+  "isFeatured": true,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

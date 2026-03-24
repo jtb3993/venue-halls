@@ -1,0 +1,62 @@
+{
+  "id": "vh-053",
+  "name": "Hemingford Grey Village Hall",
+  "slug": "hemingford-grey-village-hall",
+  "charityNumber": "317234",
+  "address": {
+    "street": "High Street",
+    "town": "Hemingford Grey",
+    "county": "Cambridgeshire",
+    "countySlug": "cambridgeshire",
+    "postcode": "PE28 9BJ",
+    "region": "East of England",
+    "regionSlug": "east-of-england"
+  },
+  "coordinates": {
+    "lat": 52.329,
+    "lng": -0.1005
+  },
+  "categories": [
+    "village-hall"
+  ],
+  "suitableFor": [
+    "parties",
+    "meetings",
+    "classes",
+    "fitness",
+    "children-parties"
+  ],
+  "description": "Hemingford Grey Village Hall sits in a picture-perfect village on the banks of the Great Ouse, home to the oldest continuously inhabited house in England — the 12th-century Manor House, inspiration for Lucy Boston's Green Knowe children's books. Thatched cottages line the winding streets that lead down to the river.\n\nThe hall seats 60 with a modern kitchen and accessible facilities. It is well used by village groups and available for private hire. The adjacent recreation ground provides outdoor space, useful for summer events and children's parties.\n\nHemingford Grey is next to its sister village Hemingford Abbots, and together they form one of the most attractive riverside settlements in Cambridgeshire. The Ouse Valley Way passes through, and the river is popular with rowers, canoeists, and anglers. St Ives, with its rare medieval bridge chapel, is 2 miles downstream.\n\nHuntingdon station is 4 miles away, with direct trains to London King's Cross in under an hour. The A14 provides access to Cambridge (15 miles) and the A1(M). Street parking is available on the High Street.",
+  "shortDescription": "Riverside village hall in Hemingford Grey, home of the oldest house in England, seating 60.",
+  "capacity": {
+    "seated": 60,
+    "standing": 85
+  },
+  "facilities": [
+    "kitchen",
+    "wheelchair-access",
+    "heating",
+    "toilets",
+    "disabled-toilets",
+    "garden"
+  ],
+  "hireRates": {
+    "hourly": "£10-£14",
+    "halfDay": "£38-£50",
+    "fullDay": "£75-£100"
+  },
+  "contact": {
+    "email": "bookings@hemingfordgreyvh.org.uk"
+  },
+  "nearbyLandmarks": [
+    "The Manor House (0.3 miles)",
+    "River Great Ouse (0.2 miles)",
+    "St Ives (2 miles)"
+  ],
+  "transportLinks": "Huntingdon station 4 miles. Cambridge 15 miles.",
+  "parkingInfo": "Street parking on High Street.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

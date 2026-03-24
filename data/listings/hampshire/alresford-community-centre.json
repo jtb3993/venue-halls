@@ -1,0 +1,64 @@
+{
+  "id": "vh-034",
+  "name": "Alresford Community Centre",
+  "slug": "alresford-community-centre",
+  "charityNumber": "311012",
+  "address": {
+    "street": "The Dean",
+    "town": "New Alresford",
+    "county": "Hampshire",
+    "countySlug": "hampshire",
+    "postcode": "SO24 9AY",
+    "region": "South East",
+    "regionSlug": "south-east"
+  },
+  "coordinates": {
+    "lat": 51.087,
+    "lng": -1.1645
+  },
+  "categories": [
+    "community-centre"
+  ],
+  "suitableFor": [
+    "parties",
+    "meetings",
+    "classes",
+    "fitness",
+    "children-parties",
+    "workshops"
+  ],
+  "description": "Alresford Community Centre is a well-equipped modern venue in one of Hampshire's most attractive Georgian market towns. New Alresford is famous for its watercress — the Watercress Line heritage railway and annual Watercress Festival celebrate this heritage — and the town's broad streets and colourful facades create a welcoming atmosphere.\n\nThe centre on The Dean offers a large main hall seating 90 with excellent acoustics, plus two meeting rooms seating 20 and 12. The main hall's sprung floor makes it popular with dance groups and fitness classes. A modern kitchen with commercial equipment supports catering for larger events.\n\nThe Watercress Line runs from Alresford to Alton, offering a unique arrival experience for event guests. The River Itchen, one of England's finest chalk streams, flows through the town's water meadows. Winchester, Hampshire's county town and former capital of England, is just 8 miles west.\n\nAlresford is on the A31 between Winchester and Alton. The centre has a car park with 35 spaces. Winchester station provides regular services to London Waterloo.",
+  "shortDescription": "Modern community centre in Georgian Alresford, seating 90 with sprung floor near the Watercress Line.",
+  "capacity": {
+    "seated": 90,
+    "standing": 130
+  },
+  "facilities": [
+    "commercial-kitchen",
+    "parking",
+    "wheelchair-access",
+    "heating",
+    "toilets",
+    "disabled-toilets",
+    "wifi"
+  ],
+  "hireRates": {
+    "hourly": "£14-£18",
+    "halfDay": "£50-£70",
+    "fullDay": "£100-£140"
+  },
+  "contact": {
+    "email": "bookings@alresfordcc.org.uk"
+  },
+  "nearbyLandmarks": [
+    "Watercress Line Railway (0.5 miles)",
+    "Winchester (8 miles)",
+    "River Itchen (0.3 miles)"
+  ],
+  "transportLinks": "Winchester station 8 miles (trains to London). A31 access.",
+  "parkingInfo": "Dedicated car park with 35 spaces.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

@@ -1,0 +1,60 @@
+{
+  "id": "vh-037",
+  "name": "Shere Village Hall",
+  "slug": "shere-village-hall",
+  "charityNumber": "312012",
+  "address": {
+    "street": "Gomshall Lane",
+    "town": "Shere",
+    "county": "Surrey",
+    "countySlug": "surrey",
+    "postcode": "GU5 9HE",
+    "region": "South East",
+    "regionSlug": "south-east"
+  },
+  "coordinates": {
+    "lat": 51.2195,
+    "lng": -0.4305
+  },
+  "categories": [
+    "village-hall"
+  ],
+  "suitableFor": [
+    "weddings",
+    "parties",
+    "meetings",
+    "classes",
+    "workshops"
+  ],
+  "description": "Shere Village Hall stands in what is often called Surrey's prettiest village — a timeless scene of a Norman church, a stream flowing through the centre, and tile-hung cottages gathered around The Square. Film crews agree: Shere has appeared in Bridget Jones's Diary and The Holiday, among others.\n\nThe hall on Gomshall Lane seats 70 in a well-maintained space with wooden floors and good natural light. A kitchen and small meeting room complete the facilities. The hall is popular for wedding receptions, with the photogenic village providing an unbeatable backdrop.\n\nShere sits in the Surrey Hills AONB within easy reach of London. The North Downs Way and Greensand Way both pass nearby, and the Silent Pool — a mysterious spring-fed lake — is half a mile east. The village has two pubs (The White Horse and The William Bray) and a tea room.\n\nGomshall station, a four-minute walk from the hall, provides direct services to Guildford (15 minutes) and Redhill. Guildford offers fast trains to London Waterloo. The A25 runs through nearby Gomshall.",
+  "shortDescription": "Village hall in picture-perfect Shere, seating 70 — Surrey's most filmed village in the Surrey Hills.",
+  "capacity": {
+    "seated": 70,
+    "standing": 100
+  },
+  "facilities": [
+    "kitchen",
+    "heating",
+    "toilets",
+    "wheelchair-access"
+  ],
+  "hireRates": {
+    "hourly": "£14-£20",
+    "halfDay": "£55-£75",
+    "fullDay": "£110-£150"
+  },
+  "contact": {
+    "email": "bookings@sherevillagehall.org.uk"
+  },
+  "nearbyLandmarks": [
+    "Silent Pool (0.5 miles)",
+    "Surrey Hills AONB (in)",
+    "Gomshall station (0.2 miles)"
+  ],
+  "transportLinks": "Gomshall station 4-min walk. Guildford 6 miles.",
+  "parkingInfo": "Limited village parking. Gomshall station car park nearby.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

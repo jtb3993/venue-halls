@@ -1,0 +1,61 @@
+{
+  "id": "vh-032",
+  "name": "Lavenham Village Hall",
+  "slug": "lavenham-village-hall",
+  "charityNumber": "310234",
+  "address": {
+    "street": "Church Street",
+    "town": "Lavenham",
+    "county": "Suffolk",
+    "countySlug": "suffolk",
+    "postcode": "CO10 9SA",
+    "region": "East of England",
+    "regionSlug": "east-of-england"
+  },
+  "coordinates": {
+    "lat": 52.1088,
+    "lng": 0.7956
+  },
+  "categories": [
+    "village-hall"
+  ],
+  "suitableFor": [
+    "parties",
+    "meetings",
+    "classes",
+    "exhibitions",
+    "workshops"
+  ],
+  "description": "Lavenham Village Hall serves what is widely considered England's finest medieval village. The timber-framed buildings, leaning and listing at impossible angles along narrow streets, have featured in countless films and television programmes, including the Harry Potter series (Godric's Hollow).\n\nThe hall on Church Street seats 70 and provides a functional, well-maintained space amid the village's architectural splendour. The magnificent Church of St Peter and St Paul, one of the great Suffolk wool churches, is a few steps away. The hall's kitchen and modern facilities make it suitable for everything from art exhibitions to private celebrations.\n\nLavenham's High Street and Market Place are lined with galleries, antique shops, tea rooms, and the famous Lavenham Guildhall (National Trust). The Swan Hotel, a celebrated half-timbered coaching inn, can accommodate event guests.\n\nThe village is 6 miles northeast of Sudbury (the nearest railway station, with services to London Liverpool Street via Marks Tey). Bury St Edmunds is 12 miles north. A public car park off Church Street provides 40 spaces.",
+  "shortDescription": "Village hall in medieval Lavenham — England's finest timber-framed village — seating 70 on Church Street.",
+  "capacity": {
+    "seated": 70,
+    "standing": 100
+  },
+  "facilities": [
+    "kitchen",
+    "parking",
+    "wheelchair-access",
+    "heating",
+    "toilets"
+  ],
+  "hireRates": {
+    "hourly": "£12-£16",
+    "halfDay": "£45-£60",
+    "fullDay": "£90-£120"
+  },
+  "contact": {
+    "email": "hire@lavenhamvillagehall.org.uk"
+  },
+  "nearbyLandmarks": [
+    "Lavenham Guildhall (0.1 miles)",
+    "Church of St Peter and St Paul (adjacent)",
+    "Sudbury (6 miles)"
+  ],
+  "transportLinks": "Sudbury station 6 miles. Bury St Edmunds 12 miles.",
+  "parkingInfo": "Public car park off Church Street with 40 spaces.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

@@ -1,0 +1,67 @@
+{
+  "id": "vh-036",
+  "name": "Wickham Community Centre",
+  "slug": "wickham-community-centre",
+  "charityNumber": "311456",
+  "address": {
+    "street": "Mill Lane",
+    "town": "Wickham",
+    "county": "Hampshire",
+    "countySlug": "hampshire",
+    "postcode": "PO17 5AL",
+    "region": "South East",
+    "regionSlug": "south-east"
+  },
+  "coordinates": {
+    "lat": 50.893,
+    "lng": -1.186
+  },
+  "categories": [
+    "community-centre"
+  ],
+  "suitableFor": [
+    "parties",
+    "meetings",
+    "classes",
+    "fitness",
+    "workshops",
+    "children-parties"
+  ],
+  "description": "Wickham Community Centre is a modern facility serving this historic Hampshire village with one of the largest village squares in England. The centre on Mill Lane provides flexible spaces that cater to the growing community's needs.\n\nThe main hall seats 100, making it one of the larger village venues in the Meon Valley. A second hall seats 40, and a committee room provides intimate meeting space for 15. All rooms are available for separate or combined hire. The centre has a fully fitted kitchen, sprung flooring in the main hall, and ample storage.\n\nWickham's annual Horse Fair, held on the square every 20th May, dates back to the 13th century and draws thousands. The village has good shops, pubs, and restaurants along the square and Bridge Street. The Meon Valley Trail, a cycling and walking route along the disused railway, passes nearby.\n\nFareham station is 5 miles south with services to London Waterloo, Southampton, and Portsmouth. The M27 is 3 miles south. The centre has a large car park with 50 spaces.",
+  "shortDescription": "Large modern community centre in Wickham, seating 100 with sprung floor in the Meon Valley.",
+  "capacity": {
+    "seated": 100,
+    "standing": 150
+  },
+  "facilities": [
+    "kitchen",
+    "parking",
+    "wheelchair-access",
+    "heating",
+    "toilets",
+    "disabled-toilets",
+    "wifi",
+    "changing-rooms"
+  ],
+  "hireRates": {
+    "hourly": "£14-£20",
+    "halfDay": "£55-£75",
+    "fullDay": "£110-£150",
+    "notes": "Second hall from £10/hour. Combined hire rates on request."
+  },
+  "contact": {
+    "email": "admin@wickhamcc.org.uk",
+    "website": "https://www.wickhamcc.org.uk"
+  },
+  "nearbyLandmarks": [
+    "Wickham Square (0.1 miles)",
+    "Meon Valley Trail (0.3 miles)",
+    "Fareham (5 miles)"
+  ],
+  "transportLinks": "Fareham station 5 miles. M27 junction 10 is 3 miles.",
+  "parkingInfo": "Large car park with 50 spaces.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

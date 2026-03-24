@@ -1,0 +1,71 @@
+{
+  "id": "vh-050",
+  "name": "Painswick Centre",
+  "slug": "painswick-centre",
+  "charityNumber": "316234",
+  "address": {
+    "street": "Bisley Street",
+    "town": "Painswick",
+    "county": "Gloucestershire",
+    "countySlug": "gloucestershire",
+    "postcode": "GL6 6QQ",
+    "region": "South West",
+    "regionSlug": "south-west"
+  },
+  "coordinates": {
+    "lat": 51.7881,
+    "lng": -2.1963
+  },
+  "categories": [
+    "community-centre"
+  ],
+  "suitableFor": [
+    "weddings",
+    "parties",
+    "meetings",
+    "classes",
+    "concerts",
+    "exhibitions",
+    "corporate"
+  ],
+  "description": "The Painswick Centre is a beautifully converted former school building in the 'Queen of the Cotswolds' — a hilltop town of pale stone known for its extraordinary churchyard of 99 clipped yew trees. The centre on Bisley Street is one of the best-equipped community venues in the Cotswolds.\n\nThe Beacon Hall, the main space, seats 100 and features a stage, professional lighting, and excellent acoustics. A smaller Green Room seats 35 and works well for meetings and intimate events. The centre also has a well-equipped kitchen, a courtyard, and multiple breakout spaces. Full disabled access is provided throughout.\n\nPainswick sits on the western edge of the Cotswolds with views across the Severn Vale to the Forest of Dean and Wales. Painswick Rococo Garden, a unique 18th-century garden, is a short walk north. The Cotswold Way national trail passes through the town.\n\nStroud station (4 miles) provides services to Gloucester, Swindon, and London Paddington. The A46 connects Painswick to Cheltenham (7 miles) and Stroud.",
+  "shortDescription": "Converted school in Painswick, 'Queen of the Cotswolds', with 100-seat Beacon Hall, stage, and professional facilities.",
+  "capacity": {
+    "seated": 100,
+    "standing": 150
+  },
+  "facilities": [
+    "commercial-kitchen",
+    "parking",
+    "wheelchair-access",
+    "heating",
+    "toilets",
+    "disabled-toilets",
+    "stage",
+    "sound-system",
+    "projector",
+    "wifi",
+    "garden"
+  ],
+  "hireRates": {
+    "hourly": "£18-£25",
+    "halfDay": "£70-£95",
+    "fullDay": "£140-£190",
+    "notes": "Green Room from £12/hour. Technical support available."
+  },
+  "contact": {
+    "email": "admin@thepainswickcentre.com",
+    "website": "https://www.thepainswickcentre.com"
+  },
+  "nearbyLandmarks": [
+    "Painswick Rococo Garden (0.5 miles)",
+    "Cotswold Way (through town)",
+    "Stroud (4 miles)"
+  ],
+  "transportLinks": "Stroud station 4 miles. Cheltenham 7 miles.",
+  "parkingInfo": "Car park with 20 spaces. Additional village parking nearby.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

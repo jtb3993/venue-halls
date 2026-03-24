@@ -1,0 +1,63 @@
+{
+  "id": "vh-029",
+  "name": "Fowey Town Hall",
+  "slug": "fowey-town-hall",
+  "charityNumber": "309456",
+  "address": {
+    "street": "Town Quay",
+    "town": "Fowey",
+    "county": "Cornwall",
+    "countySlug": "cornwall",
+    "postcode": "PL23 1AT",
+    "region": "South West",
+    "regionSlug": "south-west"
+  },
+  "coordinates": {
+    "lat": 50.3349,
+    "lng": -4.6367
+  },
+  "categories": [
+    "town-hall"
+  ],
+  "suitableFor": [
+    "weddings",
+    "parties",
+    "meetings",
+    "exhibitions",
+    "concerts",
+    "corporate"
+  ],
+  "description": "Fowey Town Hall enjoys one of the most spectacular positions of any venue in Cornwall, perched directly above Town Quay with views across the estuary to Polruan and the open sea beyond. Daphne du Maurier lived in Fowey and drew inspiration from its creeks and headlands — the literary festival held in her honour each May uses the town hall as a key venue.\n\nThe upper hall seats 90 and its tall windows frame ever-changing views of the working harbour below. A ground-floor room provides additional space for smaller gatherings. The hall's waterfront location makes it a magical setting for wedding receptions, with the passenger ferry to Polruan departing from directly outside.\n\nFowey's narrow streets are lined with galleries, boutiques, and excellent restaurants. The Hall Walk circular route provides stunning estuary views, and Readymoney Cove beach is a short walk south. The Saints Way long-distance path terminates in the town.\n\nPar station (mainline to London) is 4 miles away, and the town is accessible via the A3082 from the A390. Parking in Fowey is limited — the main car park is at the top of town, a 5-minute walk downhill.",
+  "shortDescription": "Waterfront town hall in Fowey with harbour views, seating 90 — a du Maurier country gem.",
+  "capacity": {
+    "seated": 90,
+    "standing": 130
+  },
+  "facilities": [
+    "kitchen",
+    "heating",
+    "toilets",
+    "stage",
+    "wifi"
+  ],
+  "hireRates": {
+    "hourly": "£18-£24",
+    "halfDay": "£65-£90",
+    "fullDay": "£130-£180",
+    "notes": "Wedding hire includes exclusive use and setup time."
+  },
+  "contact": {
+    "email": "info@foweytownhall.co.uk"
+  },
+  "nearbyLandmarks": [
+    "Fowey Harbour (adjacent)",
+    "Hall Walk (0.1 miles)",
+    "Readymoney Cove (0.5 miles)"
+  ],
+  "transportLinks": "Par station 4 miles. Ferry to Polruan from Town Quay.",
+  "parkingInfo": "Main car park at top of town, 5-minute walk. Very limited quayside parking.",
+  "isFeatured": true,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

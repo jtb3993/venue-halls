@@ -1,0 +1,62 @@
+{
+  "id": "vh-051",
+  "name": "Slimbridge Village Hall",
+  "slug": "slimbridge-village-hall",
+  "charityNumber": "316456",
+  "address": {
+    "street": "St John's Road",
+    "town": "Slimbridge",
+    "county": "Gloucestershire",
+    "countySlug": "gloucestershire",
+    "postcode": "GL2 7BP",
+    "region": "South West",
+    "regionSlug": "south-west"
+  },
+  "coordinates": {
+    "lat": 51.738,
+    "lng": -2.3952
+  },
+  "categories": [
+    "village-hall"
+  ],
+  "suitableFor": [
+    "parties",
+    "meetings",
+    "classes",
+    "children-parties",
+    "fundraisers"
+  ],
+  "description": "Slimbridge Village Hall is in the village best known as home to the Wildfowl and Wetlands Trust (WWT) — the world's first wetland centre, founded by Sir Peter Scott in 1946. The hall on St John's Road serves a farming community on the edge of the Severn Estuary.\n\nThe practical main hall seats 60 and benefits from a fitted kitchen, good heating, and accessible facilities. A playing field adjacent to the hall can be used for outdoor activities alongside hall hire. The venue is popular for children's parties, community suppers, and regular group meetings.\n\nThe WWT Slimbridge reserve attracts hundreds of thousands of visitors annually and is renowned for its wintering wild geese and flamingos. The Gloucester and Sharpness Canal towpath, popular with walkers and cyclists, passes through the parish. The Cotswold escarpment rises to the east.\n\nCam and Dursley station (5 miles) provides services to Bristol and Gloucester. The M5 (junction 13 or 14) is 3 miles east. A car park beside the hall provides 20 spaces.",
+  "shortDescription": "Village hall in Slimbridge beside the WWT wetland centre, seating 60 with playing field.",
+  "capacity": {
+    "seated": 60,
+    "standing": 85
+  },
+  "facilities": [
+    "kitchen",
+    "parking",
+    "wheelchair-access",
+    "heating",
+    "toilets",
+    "garden"
+  ],
+  "hireRates": {
+    "hourly": "£10-£14",
+    "halfDay": "£38-£50",
+    "fullDay": "£75-£100"
+  },
+  "contact": {
+    "email": "bookings@slimbridgevh.org.uk"
+  },
+  "nearbyLandmarks": [
+    "WWT Slimbridge (1 mile)",
+    "Gloucester and Sharpness Canal (0.5 miles)",
+    "M5 (3 miles)"
+  ],
+  "transportLinks": "Cam and Dursley station 5 miles. M5 junction 13/14 3 miles.",
+  "parkingInfo": "Car park with 20 spaces beside the hall.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

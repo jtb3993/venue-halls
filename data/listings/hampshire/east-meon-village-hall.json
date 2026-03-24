@@ -1,0 +1,64 @@
+{
+  "id": "vh-035",
+  "name": "East Meon Village Hall",
+  "slug": "east-meon-village-hall",
+  "charityNumber": "311234",
+  "address": {
+    "street": "Workhouse Lane",
+    "town": "East Meon",
+    "county": "Hampshire",
+    "countySlug": "hampshire",
+    "postcode": "GU32 1PH",
+    "region": "South East",
+    "regionSlug": "south-east"
+  },
+  "coordinates": {
+    "lat": 51.003,
+    "lng": -1.018
+  },
+  "categories": [
+    "village-hall"
+  ],
+  "suitableFor": [
+    "weddings",
+    "parties",
+    "meetings",
+    "classes",
+    "fundraisers"
+  ],
+  "description": "East Meon Village Hall is tucked away in one of the South Downs' most beautiful villages, where the River Meon rises from chalk springs and thatched cottages cluster around a Norman church that houses the remarkable Tournai marble font — one of only four in England.\n\nThe hall seats 75 in a light, well-proportioned room with views to the surrounding chalk hills. A fitted kitchen and small bar area support events, and the hall opens onto a garden that backs onto the cricket ground — as quintessentially English a setting as you could wish for. The hall has level access and accessible toilet facilities.\n\nEast Meon is in the South Downs National Park, surrounded by superb walking and cycling routes. The South Downs Way national trail crosses the ridge above the village, and Butser Hill — the highest point on the downs — is 4 miles southeast. The village has an excellent pub (Ye Olde George Inn) and a community shop.\n\nPetersfield, with direct trains to London Waterloo in under an hour, is 5 miles east. The A3 provides access to Portsmouth (15 miles) and London.",
+  "shortDescription": "Village hall in picture-perfect East Meon in the South Downs, seating 75 with garden and cricket ground views.",
+  "capacity": {
+    "seated": 75,
+    "standing": 110
+  },
+  "facilities": [
+    "kitchen",
+    "parking",
+    "wheelchair-access",
+    "heating",
+    "toilets",
+    "disabled-toilets",
+    "bar",
+    "garden"
+  ],
+  "hireRates": {
+    "hourly": "£12-£16",
+    "halfDay": "£45-£60",
+    "fullDay": "£90-£120"
+  },
+  "contact": {
+    "email": "hire@eastmeonvh.org.uk"
+  },
+  "nearbyLandmarks": [
+    "South Downs National Park (in)",
+    "Butser Hill (4 miles)",
+    "Petersfield (5 miles)"
+  ],
+  "transportLinks": "Petersfield station 5 miles (trains to London Waterloo).",
+  "parkingInfo": "Car park adjacent to hall with 20 spaces.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

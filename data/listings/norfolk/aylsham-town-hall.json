@@ -1,0 +1,64 @@
+{
+  "id": "vh-008",
+  "name": "Aylsham Town Hall",
+  "slug": "aylsham-town-hall",
+  "charityNumber": "304567",
+  "address": {
+    "street": "Market Place",
+    "town": "Aylsham",
+    "county": "Norfolk",
+    "countySlug": "norfolk",
+    "postcode": "NR11 6EL",
+    "region": "East of England",
+    "regionSlug": "east-of-england"
+  },
+  "coordinates": {
+    "lat": 52.7936,
+    "lng": 1.2525
+  },
+  "categories": [
+    "town-hall"
+  ],
+  "suitableFor": [
+    "weddings",
+    "parties",
+    "meetings",
+    "concerts",
+    "exhibitions",
+    "corporate"
+  ],
+  "description": "Aylsham Town Hall is a Grade II listed Georgian building dominating the Market Place of this attractive Norfolk market town. With its elegant portico and assembly room, the Town Hall has served the community since 1857 and remains one of the most distinguished venue hire spaces in the Broads area.\n\nThe first-floor assembly room is the hall's showpiece: a grand space with tall windows, original plasterwork, and a capacity of 100 seated. The room's proportions and natural light make it exceptional for wedding receptions and formal dinners. A ground-floor meeting room seats 30 for smaller functions.\n\nAylsham sits at the southern gateway to the Norfolk Broads and is the terminus of the Bure Valley Railway, a narrow-gauge heritage line running to Wroxham. Blickling Hall, one of Norfolk's grandest National Trust properties, is just a mile from the town centre. The town's Monday market has traded since the 13th century, and independent shops and cafes line the Market Place.\n\nThe hall is in the heart of town with public car parks within 100 metres. Norwich is 12 miles south via the A140, and Cromer is 13 miles to the north.",
+  "shortDescription": "Grand Georgian Town Hall in Aylsham's Market Place, seating 100 with listed assembly room near the Norfolk Broads.",
+  "capacity": {
+    "seated": 100,
+    "standing": 140
+  },
+  "facilities": [
+    "kitchen",
+    "heating",
+    "toilets",
+    "stage",
+    "wifi"
+  ],
+  "hireRates": {
+    "hourly": "£20-£28",
+    "halfDay": "£80-£110",
+    "fullDay": "£160-£220",
+    "notes": "Licensed for civil ceremonies. Wedding packages from £350."
+  },
+  "contact": {
+    "email": "bookings@aylshamtownhall.co.uk",
+    "website": "https://www.aylshamtownhall.co.uk"
+  },
+  "nearbyLandmarks": [
+    "Blickling Hall (1 mile)",
+    "Bure Valley Railway (adjacent)",
+    "Norfolk Broads (4 miles)"
+  ],
+  "transportLinks": "12 miles from Norwich via A140. Regular bus services.",
+  "parkingInfo": "Public car parks within 100m of the hall.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

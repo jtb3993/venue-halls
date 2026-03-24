@@ -1,0 +1,46 @@
+---
+import BaseLayout from "../../../../layouts/BaseLayout.astro";
+import BreadcrumbNav from "../../../../components/BreadcrumbNav.astro";
+import VenueCard from "../../../../components/VenueCard.astro";
+import { getUniqueCounties, getVenuesByCounty } from "../../../../utils/venues";
+import { countyTitle, countyDescription, canonicalUrl } from "../../../../utils/seo";
+
+export async function getStaticPaths() {
+  const counties = getUniqueCounties();
+  return counties.map((county) => ({
+    params: { region: county.regionSlug, county: county.slug },
+    props: { county },
+  }));
+}
+
+const { county } = Astro.props;
+const venues = getVenuesByCounty(county.slug).sort((a, b) => a.address.town.localeCompare(b.address.town));
+const canonical = canonicalUrl(`/venues/${county.regionSlug}/${county.slug}/`);
+---
+
+<BaseLayout
+  title={countyTitle(county.name)}
+  description={countyDescription(county.name, venues.length)}
+  canonical={canonical}
+>
+  <div class="max-w-6xl mx-auto px-4 py-8">
+    <BreadcrumbNav crumbs={[
+      { label: "Venues", href: "/venues/" },
+      { label: county.region, href: `/venues/${county.regionSlug}/` },
+      { label: county.name },
+    ]} />
+
+    <h1 class="text-3xl font-bold text-gray-900 mb-2">
+      Village Halls & Venues in {county.name}
+    </h1>
+    <p class="text-gray-500 mb-8">
+      {venues.length} venue{venues.length !== 1 ? "s" : ""} available for hire in {county.name}, {county.region}.
+    </p>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+      {venues.map((venue) => (
+        <VenueCard venue={venue} />
+      ))}
+    </div>
+  </div>
+</BaseLayout>

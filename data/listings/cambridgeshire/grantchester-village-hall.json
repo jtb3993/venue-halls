@@ -1,0 +1,61 @@
+{
+  "id": "vh-052",
+  "name": "Grantchester Village Hall",
+  "slug": "grantchester-village-hall",
+  "charityNumber": "317012",
+  "address": {
+    "street": "High Street",
+    "town": "Grantchester",
+    "county": "Cambridgeshire",
+    "countySlug": "cambridgeshire",
+    "postcode": "CB3 9NF",
+    "region": "East of England",
+    "regionSlug": "east-of-england"
+  },
+  "coordinates": {
+    "lat": 52.1755,
+    "lng": 0.0965
+  },
+  "categories": [
+    "village-hall"
+  ],
+  "suitableFor": [
+    "parties",
+    "meetings",
+    "classes",
+    "workshops",
+    "exhibitions"
+  ],
+  "description": "Grantchester Village Hall serves the village immortalised by Rupert Brooke's poem 'The Old Vicarage, Grantchester' and by the ITV detective series Grantchester. The village's thatched cottages, riverside meadows, and the famous Orchard Tea Garden create an atmosphere of timeless English charm just two miles from Cambridge.\n\nThe hall on the High Street seats 65 and provides a practical space with a kitchen and modern facilities. Its proximity to Cambridge makes it attractive for events that want a village setting without being far from the city. Regular hirers include art classes, parish meetings, and local societies.\n\nThe walk or punt along the River Cam from Cambridge to Grantchester is one of the great English excursions. The meadows between the two are beloved of students and locals alike. Byron's Pool, where Lord Byron allegedly swam, is south of the village.\n\nCambridge station is 3 miles away with direct trains to London King's Cross (50 minutes). The village is accessible by foot, bicycle, or car from Cambridge — cycling is the most popular option. A small car park serves the hall.",
+  "shortDescription": "Village hall in literary Grantchester, 2 miles from Cambridge, seating 65 near the River Cam.",
+  "capacity": {
+    "seated": 65,
+    "standing": 90
+  },
+  "facilities": [
+    "kitchen",
+    "parking",
+    "heating",
+    "toilets",
+    "wheelchair-access"
+  ],
+  "hireRates": {
+    "hourly": "£12-£16",
+    "halfDay": "£45-£60",
+    "fullDay": "£90-£120"
+  },
+  "contact": {
+    "email": "hall@grantchestervh.org.uk"
+  },
+  "nearbyLandmarks": [
+    "Orchard Tea Garden (0.2 miles)",
+    "Cambridge (2 miles)",
+    "River Cam (0.3 miles)"
+  ],
+  "transportLinks": "Cambridge station 3 miles. Walk/cycle from Cambridge.",
+  "parkingInfo": "Small car park beside hall. Cycling recommended.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

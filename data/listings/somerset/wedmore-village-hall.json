@@ -1,0 +1,68 @@
+{
+  "id": "vh-019",
+  "name": "Wedmore Village Hall",
+  "slug": "wedmore-village-hall",
+  "charityNumber": "307012",
+  "address": {
+    "street": "The Borough",
+    "town": "Wedmore",
+    "county": "Somerset",
+    "countySlug": "somerset",
+    "postcode": "BS28 4EB",
+    "region": "South West",
+    "regionSlug": "south-west"
+  },
+  "coordinates": {
+    "lat": 51.2277,
+    "lng": -2.8181
+  },
+  "categories": [
+    "village-hall"
+  ],
+  "suitableFor": [
+    "weddings",
+    "parties",
+    "meetings",
+    "classes",
+    "concerts",
+    "exhibitions"
+  ],
+  "description": "Wedmore Village Hall is the social hub of this historic Somerset village, perched on the Isle of Wedmore — a ridge of higher ground surrounded by the Somerset Levels. King Alfred signed a treaty with the Danes here in 878 AD, and the village retains a sense of quiet importance with its grand church, independent shops, and thriving food scene.\n\nThe hall seats 100 and features a well-maintained stage with lighting rig, making it one of the better-equipped performance spaces in rural Somerset. The Wedmore Arts Festival uses the hall annually, and regular film screenings take advantage of the blackout curtains and screen. A spacious kitchen opens via a servery to the main hall.\n\nWedmore is known for its foodie credentials: the Wedmore Harvest Home is one of the largest village harvest festivals in the country. Cheddar Gorge is 4 miles south, Glastonbury 8 miles southeast, and Wells — England's smallest city — is 6 miles east.\n\nThe hall has a car park with 25 spaces and is fully accessible. Bristol is 25 miles to the north, and Highbridge & Burnham station is 9 miles away with services to Bristol and Taunton.",
+  "shortDescription": "Well-equipped village hall in historic Wedmore on the Somerset Levels, seating 100 with stage and lighting.",
+  "capacity": {
+    "seated": 100,
+    "standing": 150
+  },
+  "facilities": [
+    "kitchen",
+    "parking",
+    "wheelchair-access",
+    "heating",
+    "toilets",
+    "disabled-toilets",
+    "stage",
+    "projector",
+    "sound-system"
+  ],
+  "hireRates": {
+    "hourly": "£14-£18",
+    "halfDay": "£50-£70",
+    "fullDay": "£100-£140",
+    "notes": "Stage lighting and sound system available at additional cost."
+  },
+  "contact": {
+    "email": "bookings@wedmorevillagehall.co.uk",
+    "website": "https://www.wedmorevillagehall.co.uk"
+  },
+  "nearbyLandmarks": [
+    "Cheddar Gorge (4 miles)",
+    "Wells (6 miles)",
+    "Glastonbury (8 miles)"
+  ],
+  "transportLinks": "9 miles from Highbridge & Burnham station. Bristol 25 miles.",
+  "parkingInfo": "Car park with 25 spaces.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

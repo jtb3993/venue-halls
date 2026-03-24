@@ -1,0 +1,66 @@
+{
+  "id": "vh-023",
+  "name": "Helmsley Arts Centre",
+  "slug": "helmsley-arts-centre",
+  "charityNumber": "308012",
+  "address": {
+    "street": "Meeting House Court",
+    "town": "Helmsley",
+    "county": "North Yorkshire",
+    "countySlug": "north-yorkshire",
+    "postcode": "YO62 5DW",
+    "region": "Yorkshire and the Humber",
+    "regionSlug": "yorkshire-and-the-humber"
+  },
+  "coordinates": {
+    "lat": 54.2462,
+    "lng": -1.0584
+  },
+  "categories": [
+    "community-centre"
+  ],
+  "suitableFor": [
+    "meetings",
+    "workshops",
+    "exhibitions",
+    "concerts",
+    "corporate"
+  ],
+  "description": "Helmsley Arts Centre occupies a converted Friends Meeting House in the heart of this popular North York Moors market town. The centre sits just off the Market Place, surrounded by Helmsley's independent shops, tea rooms, and galleries, with the ruins of Helmsley Castle visible from the courtyard.\n\nThe main performance space seats 65 in a retractable tiered arrangement, allowing flexible configuration for theatre, talks, film screenings, and music events. A smaller gallery space provides an intimate setting for exhibitions, workshops, and meetings for up to 20. The centre has a small café area and kitchen facilities.\n\nHelmsley is the western gateway to the North York Moors National Park and the starting point of the Cleveland Way national trail. Rievaulx Abbey, one of England's most atmospheric monastic ruins, is 3 miles west. The Helmsley Walled Garden, open to visitors, is a five-minute walk.\n\nYork is 24 miles south, and Thirsk station (on the East Coast Main Line) is 14 miles west. Helmsley's central car park provides ample parking.",
+  "shortDescription": "Converted Friends Meeting House in Helmsley, seating 65 with flexible staging on the edge of the North York Moors.",
+  "capacity": {
+    "seated": 65,
+    "standing": 90
+  },
+  "facilities": [
+    "kitchen",
+    "wheelchair-access",
+    "heating",
+    "toilets",
+    "disabled-toilets",
+    "projector",
+    "sound-system",
+    "wifi"
+  ],
+  "hireRates": {
+    "hourly": "£18-£24",
+    "halfDay": "£65-£90",
+    "fullDay": "£130-£180",
+    "notes": "Technical support available for performance events."
+  },
+  "contact": {
+    "email": "info@helmsleyarts.co.uk",
+    "website": "https://www.helmsleyarts.co.uk"
+  },
+  "nearbyLandmarks": [
+    "Helmsley Castle (0.2 miles)",
+    "Rievaulx Abbey (3 miles)",
+    "North York Moors (adjacent)"
+  ],
+  "transportLinks": "York 24 miles. Thirsk station 14 miles.",
+  "parkingInfo": "Central car park in Helmsley, 2-minute walk.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}

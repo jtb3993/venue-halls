@@ -1,0 +1,37 @@
+---
+interface Props {
+  rates: {
+    hourly?: string;
+    halfDay?: string;
+    fullDay?: string;
+    weekend?: string;
+    notes?: string;
+  };
+}
+
+const { rates } = Astro.props;
+const rows = [
+  rates.hourly && { label: "Hourly", value: rates.hourly },
+  rates.halfDay && { label: "Half Day", value: rates.halfDay },
+  rates.fullDay && { label: "Full Day", value: rates.fullDay },
+  rates.weekend && { label: "Weekend", value: rates.weekend },
+].filter(Boolean);
+---
+
+{rows.length > 0 && (
+  <div>
+    <table class="w-full text-sm">
+      <tbody>
+        {rows.map((row) => (
+          <tr class="border-b border-gray-100">
+            <td class="py-2 text-gray-600">{row.label}</td>
+            <td class="py-2 font-medium text-right">{row.value}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+    {rates.notes && (
+      <p class="text-xs text-gray-500 mt-2">{rates.notes}</p>
+    )}
+  </div>
+)}

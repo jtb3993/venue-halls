@@ -1,0 +1,59 @@
+{
+  "id": "vh-022",
+  "name": "Mells Village Hall",
+  "slug": "mells-village-hall",
+  "charityNumber": "307678",
+  "address": {
+    "street": "New Street",
+    "town": "Mells",
+    "county": "Somerset",
+    "countySlug": "somerset",
+    "postcode": "BA11 3QA",
+    "region": "South West",
+    "regionSlug": "south-west"
+  },
+  "coordinates": {
+    "lat": 51.2483,
+    "lng": -2.39
+  },
+  "categories": [
+    "memorial-hall"
+  ],
+  "suitableFor": [
+    "parties",
+    "meetings",
+    "classes",
+    "concerts",
+    "workshops"
+  ],
+  "description": "Mells Memorial Hall was designed by Sir Edwin Lutyens in 1924 as a war memorial for this beautiful estate village near Frome. The hall's Lutyens provenance gives it an architectural distinction rare among village halls, with its classical proportions, stone construction, and elegant simplicity.\n\nThe main room seats 55 beneath a high ceiling with clerestory windows that fill the space with soft light. The Lutyens-designed fireplace is the hall's centrepiece. A separate committee room accommodates 15. The village has enjoyed a cultural renaissance in recent years, with the Talbot Inn (a coaching inn on the village street) and the nearby Hauser & Wirth gallery in Bruton attracting visitors.\n\nMells itself is a quiet estate village of stone cottages and farm buildings, with a remarkable church containing works by Burne-Jones and Eric Gill. The village walled garden, open to the public, is a short walk from the hall.\n\nFrome is 3 miles south, and Bath is 12 miles northwest. Frome station provides direct services to Bristol, Bath, and Weymouth. Parking is available on New Street.",
+  "shortDescription": "Lutyens-designed memorial hall in picturesque Mells, seating 55 with distinctive architectural heritage.",
+  "capacity": {
+    "seated": 55,
+    "standing": 80
+  },
+  "facilities": [
+    "kitchen",
+    "heating",
+    "toilets"
+  ],
+  "hireRates": {
+    "hourly": "£14-£18",
+    "halfDay": "£50-£70",
+    "fullDay": "£100-£140"
+  },
+  "contact": {
+    "email": "hire@mellsmemorialhall.org.uk"
+  },
+  "nearbyLandmarks": [
+    "Mells Walled Garden (0.2 miles)",
+    "Frome (3 miles)",
+    "Hauser & Wirth Bruton (8 miles)"
+  ],
+  "transportLinks": "Frome station 3 miles. Bath 12 miles.",
+  "parkingInfo": "Street parking on New Street.",
+  "isFeatured": false,
+  "lastUpdated": "2026-03-23",
+  "dataSource": "manual",
+  "isEnriched": true
+}
